@@ -10,7 +10,16 @@
     <itunes:block>Yes</itunes:block>
     <itunes:explicit>false</itunes:explicit>
     <itunes:category text="News"/>
-    <lastBuildDate>Fri, 27 Nov 2026 05:17:36 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 29 Nov 2026 05:16:35 +0000</lastBuildDate>
+    <item>
+      <title>Sonntag, 29. November: Spanien-Wahl, BSW-Bruch, Vorausplanung</title>
+      <description>Spanien wählt, das BSW verliert Mitgründer im Streit um die AfD, die Rente spaltet die Koalition, und zwei neue Arbeiten zur digitalen Vorausplanung.</description>
+      <guid isPermaLink="false">morgen-briefing-2026-11-29-5010539</guid>
+      <pubDate>Sun, 29 Nov 2026 06:00:00 +0100</pubDate>
+      <enclosure url="https://2anton1.github.io/morgen-briefing/audio/2026-11-29.mp3?v=5010539" length="5010539" type="audio/mpeg"/>
+      <itunes:duration>6:57</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>Freitag, 27. November: EU-Patt, Metall-Tarif, Spanien-Wahl</title>
       <description>EU-Haushaltsgipfel ohne Einigung, neuer EZB-Kandidat, Tarifabschluss Metall, Wahl in Spanien und der Präventionsbericht – dazu Cochrane zur Vorausplanung bei Kindern.</description>
