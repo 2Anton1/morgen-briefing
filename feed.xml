@@ -10,7 +10,16 @@
     <itunes:block>Yes</itunes:block>
     <itunes:explicit>false</itunes:explicit>
     <itunes:category text="News"/>
-    <lastBuildDate>Sun, 29 Nov 2026 05:16:35 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 30 Nov 2026 05:16:57 +0000</lastBuildDate>
+    <item>
+      <title>Montag, 30. November: Rechtsruck in Spanien, Pflegereform</title>
+      <description>Spanien nach der Wahl, Selenskyjs Waffenstillstandssignal, Gaza-Pilottruppe, Länder-Widerstand gegen die Pflegereform und eine Studie zu demografischen Profilen in KI-Empfehlungen.</description>
+      <guid isPermaLink="false">morgen-briefing-2026-11-30-6614562</guid>
+      <pubDate>Mon, 30 Nov 2026 06:00:00 +0100</pubDate>
+      <enclosure url="https://2anton1.github.io/morgen-briefing/audio/2026-11-30.mp3?v=6614562" length="6614562" type="audio/mpeg"/>
+      <itunes:duration>9:11</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>Sonntag, 29. November: Spanien-Wahl, BSW-Bruch, Vorausplanung</title>
       <description>Spanien wählt, das BSW verliert Mitgründer im Streit um die AfD, die Rente spaltet die Koalition, und zwei neue Arbeiten zur digitalen Vorausplanung.</description>
