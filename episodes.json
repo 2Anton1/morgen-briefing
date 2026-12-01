@@ -1,13 +1,5 @@
 [
  {
-  "date": "2026-11-16",
-  "title": "Montag, 16. November: Audit-Validierung und Krankenhaustag",
-  "summary": "Ruhiger Posteingang, Kritik zum Krankenhaustag und eine Studie zur KI-gestützten Risk-of-Bias-Bewertung mit menschlicher Prüfung.",
-  "file": "2026-11-16.mp3",
-  "bytes": 5275107,
-  "duration": 439.562449
- },
- {
   "date": "2026-11-17",
   "title": "Dienstag, 17. November: Promotion vorbereiten, Persona-Effekte",
   "summary": "Freier Tag vor voller Woche, Agenda für das Promotionsgespräch und drei Studien zu Persona-Prompts, Geschlechter-Bias und Vorausplanung.",
@@ -110,5 +102,13 @@
   "file": "2026-11-30.mp3",
   "bytes": 6614562,
   "duration": 551.183673
+ },
+ {
+  "date": "2026-12-01",
+  "title": "Dienstag, 1. Dezember: Energiepaket, Sarkozy-Urteil, Welt-Aids-Tag",
+  "summary": "Koalition einigt sich auf EEG und Netzpaket, Sarkozys Haftstrafe bestätigt, Inflation und Impfschaden-Urteil, Europa verfehlt HIV-Ziel, Meta-Analyse zu KI-Therapie.",
+  "file": "2026-12-01.mp3",
+  "bytes": 6339336,
+  "duration": 528.248163
  }
 ]
