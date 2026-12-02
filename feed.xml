@@ -10,7 +10,16 @@
     <itunes:block>Yes</itunes:block>
     <itunes:explicit>false</itunes:explicit>
     <itunes:category text="News"/>
-    <lastBuildDate>Tue, 01 Dec 2026 05:16:12 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 02 Dec 2026 05:16:36 +0000</lastBuildDate>
+    <item>
+      <title>Mittwoch, 2. Dezember: Ford-Aus, Spritpreisdeckel, Magdeburg</title>
+      <description>Ford beendet die Autoproduktion in Köln, das Kabinett berät den Spritpreisdeckel, Magdeburg vor der Ministerpräsidentenwahl, Kim in Peking und was KI-Kompetenz im Gesundheitswesen heißt.</description>
+      <guid isPermaLink="false">morgen-briefing-2026-12-02-7065958</guid>
+      <pubDate>Wed, 02 Dec 2026 06:00:00 +0100</pubDate>
+      <enclosure url="https://2anton1.github.io/morgen-briefing/audio/2026-12-02.mp3?v=7065958" length="7065958" type="audio/mpeg"/>
+      <itunes:duration>9:48</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>Dienstag, 1. Dezember: Energiepaket, Sarkozy-Urteil, Welt-Aids-Tag</title>
       <description>Koalition einigt sich auf EEG und Netzpaket, Sarkozys Haftstrafe bestätigt, Inflation und Impfschaden-Urteil, Europa verfehlt HIV-Ziel, Meta-Analyse zu KI-Therapie.</description>
@@ -126,15 +135,6 @@
       <pubDate>Wed, 18 Nov 2026 06:00:00 +0100</pubDate>
       <enclosure url="https://2anton1.github.io/morgen-briefing/audio/2026-11-18.mp3?v=6009253" length="6009253" type="audio/mpeg"/>
       <itunes:duration>8:20</itunes:duration>
-      <itunes:explicit>false</itunes:explicit>
-    </item>
-    <item>
-      <title>Dienstag, 17. November: Promotion vorbereiten, Persona-Effekte</title>
-      <description>Freier Tag vor voller Woche, Agenda für das Promotionsgespräch und drei Studien zu Persona-Prompts, Geschlechter-Bias und Vorausplanung.</description>
-      <guid isPermaLink="false">morgen-briefing-2026-11-17-5845935</guid>
-      <pubDate>Tue, 17 Nov 2026 06:00:00 +0100</pubDate>
-      <enclosure url="https://2anton1.github.io/morgen-briefing/audio/2026-11-17.mp3?v=5845935" length="5845935" type="audio/mpeg"/>
-      <itunes:duration>8:07</itunes:duration>
       <itunes:explicit>false</itunes:explicit>
     </item>
   </channel>

@@ -1,13 +1,5 @@
 [
  {
-  "date": "2026-11-17",
-  "title": "Dienstag, 17. November: Promotion vorbereiten, Persona-Effekte",
-  "summary": "Freier Tag vor voller Woche, Agenda für das Promotionsgespräch und drei Studien zu Persona-Prompts, Geschlechter-Bias und Vorausplanung.",
-  "file": "2026-11-17.mp3",
-  "bytes": 5845935,
-  "duration": 487.131429
- },
- {
   "date": "2026-11-18",
   "title": "Mittwoch, 18. November: Gesundheitsetat und synthetische Befragte",
   "summary": "Voller Tag mit vier Terminen, Gesundheitsetat 2027 mit deutlichem Minus, zwei Studien zu Sprachmodellen in Umfragen und Patienten-Chatbots, Vorbereitung auf das AIM-SAFE-Gespräch.",
@@ -110,5 +102,13 @@
   "file": "2026-12-01.mp3",
   "bytes": 6339336,
   "duration": 528.248163
+ },
+ {
+  "date": "2026-12-02",
+  "title": "Mittwoch, 2. Dezember: Ford-Aus, Spritpreisdeckel, Magdeburg",
+  "summary": "Ford beendet die Autoproduktion in Köln, das Kabinett berät den Spritpreisdeckel, Magdeburg vor der Ministerpräsidentenwahl, Kim in Peking und was KI-Kompetenz im Gesundheitswesen heißt.",
+  "file": "2026-12-02.mp3",
+  "bytes": 7065958,
+  "duration": 588.8
  }
 ]
