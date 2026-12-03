@@ -10,7 +10,16 @@
     <itunes:block>Yes</itunes:block>
     <itunes:explicit>false</itunes:explicit>
     <itunes:category text="News"/>
-    <lastBuildDate>Wed, 02 Dec 2026 05:16:36 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 03 Dec 2026 05:16:32 +0000</lastBuildDate>
+    <item>
+      <title>Donnerstag, 3. Dezember: Spritpreisdeckel, Hilfsmittelgesetz, Kiew</title>
+      <description>Der Spritpreisdeckel ist beschlossen, das Kabinett will Bürokratie im Gesundheitswesen abbauen, Angriffe auf Kiew treffen die deutsche Botschaft, Merkel warnt vor der Wahl in Magdeburg und eine Studie zu Anstößen für Gespräche am Lebensende.</description>
+      <guid isPermaLink="false">morgen-briefing-2026-12-03-6928658</guid>
+      <pubDate>Thu, 03 Dec 2026 06:00:00 +0100</pubDate>
+      <enclosure url="https://2anton1.github.io/morgen-briefing/audio/2026-12-03.mp3?v=6928658" length="6928658" type="audio/mpeg"/>
+      <itunes:duration>9:37</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>Mittwoch, 2. Dezember: Ford-Aus, Spritpreisdeckel, Magdeburg</title>
       <description>Ford beendet die Autoproduktion in Köln, das Kabinett berät den Spritpreisdeckel, Magdeburg vor der Ministerpräsidentenwahl, Kim in Peking und was KI-Kompetenz im Gesundheitswesen heißt.</description>
@@ -126,15 +135,6 @@
       <pubDate>Thu, 19 Nov 2026 06:00:00 +0100</pubDate>
       <enclosure url="https://2anton1.github.io/morgen-briefing/audio/2026-11-19.mp3?v=5496417" length="5496417" type="audio/mpeg"/>
       <itunes:duration>7:38</itunes:duration>
-      <itunes:explicit>false</itunes:explicit>
-    </item>
-    <item>
-      <title>Mittwoch, 18. November: Gesundheitsetat und synthetische Befragte</title>
-      <description>Voller Tag mit vier Terminen, Gesundheitsetat 2027 mit deutlichem Minus, zwei Studien zu Sprachmodellen in Umfragen und Patienten-Chatbots, Vorbereitung auf das AIM-SAFE-Gespräch.</description>
-      <guid isPermaLink="false">morgen-briefing-2026-11-18-6009253</guid>
-      <pubDate>Wed, 18 Nov 2026 06:00:00 +0100</pubDate>
-      <enclosure url="https://2anton1.github.io/morgen-briefing/audio/2026-11-18.mp3?v=6009253" length="6009253" type="audio/mpeg"/>
-      <itunes:duration>8:20</itunes:duration>
       <itunes:explicit>false</itunes:explicit>
     </item>
   </channel>

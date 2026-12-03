@@ -1,13 +1,5 @@
 [
  {
-  "date": "2026-11-18",
-  "title": "Mittwoch, 18. November: Gesundheitsetat und synthetische Befragte",
-  "summary": "Voller Tag mit vier Terminen, Gesundheitsetat 2027 mit deutlichem Minus, zwei Studien zu Sprachmodellen in Umfragen und Patienten-Chatbots, Vorbereitung auf das AIM-SAFE-Gespräch.",
-  "file": "2026-11-18.mp3",
-  "bytes": 6009253,
-  "duration": 500.741224
- },
- {
   "date": "2026-11-19",
   "title": "Donnerstag, 19. November: Apps, Bias und Symptom-Checker",
   "summary": "WHO-Fahrplan zu digitaler psychischer Gesundheit, eine Übersicht zu Verzerrungen bei Sprachmodellen, Evidenzlücken bei Symptom-Checkern und KI-Entlassbriefe.",
@@ -110,5 +102,13 @@
   "file": "2026-12-02.mp3",
   "bytes": 7065958,
   "duration": 588.8
+ },
+ {
+  "date": "2026-12-03",
+  "title": "Donnerstag, 3. Dezember: Spritpreisdeckel, Hilfsmittelgesetz, Kiew",
+  "summary": "Der Spritpreisdeckel ist beschlossen, das Kabinett will Bürokratie im Gesundheitswesen abbauen, Angriffe auf Kiew treffen die deutsche Botschaft, Merkel warnt vor der Wahl in Magdeburg und eine Studie zu Anstößen für Gespräche am Lebensende.",
+  "file": "2026-12-03.mp3",
+  "bytes": 6928658,
+  "duration": 577.358367
  }
 ]
