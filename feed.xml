@@ -10,7 +10,16 @@
     <itunes:block>Yes</itunes:block>
     <itunes:explicit>false</itunes:explicit>
     <itunes:category text="News"/>
-    <lastBuildDate>Thu, 03 Dec 2026 05:16:32 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 04 Dec 2026 05:16:06 +0000</lastBuildDate>
+    <item>
+      <title>Freitag, 4. Dezember: Magdeburg, Kiew, Stromrekord, Termingarantie</title>
+      <description>Gegenkandidatin in Sachsen-Anhalt, neue Angriffe auf Kiew, Rekord an der Strombörse, Sieben-Tage-Termingarantie und wie verlässlich Chatbot-Bewertungen sind.</description>
+      <guid isPermaLink="false">morgen-briefing-2026-12-04-6899506</guid>
+      <pubDate>Fri, 04 Dec 2026 06:00:00 +0100</pubDate>
+      <enclosure url="https://2anton1.github.io/morgen-briefing/audio/2026-12-04.mp3?v=6899506" length="6899506" type="audio/mpeg"/>
+      <itunes:duration>9:34</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>Donnerstag, 3. Dezember: Spritpreisdeckel, Hilfsmittelgesetz, Kiew</title>
       <description>Der Spritpreisdeckel ist beschlossen, das Kabinett will Bürokratie im Gesundheitswesen abbauen, Angriffe auf Kiew treffen die deutsche Botschaft, Merkel warnt vor der Wahl in Magdeburg und eine Studie zu Anstößen für Gespräche am Lebensende.</description>
@@ -126,15 +135,6 @@
       <pubDate>Fri, 20 Nov 2026 06:00:00 +0100</pubDate>
       <enclosure url="https://2anton1.github.io/morgen-briefing/audio/2026-11-20.mp3?v=5552214" length="5552214" type="audio/mpeg"/>
       <itunes:duration>7:42</itunes:duration>
-      <itunes:explicit>false</itunes:explicit>
-    </item>
-    <item>
-      <title>Donnerstag, 19. November: Apps, Bias und Symptom-Checker</title>
-      <description>WHO-Fahrplan zu digitaler psychischer Gesundheit, eine Übersicht zu Verzerrungen bei Sprachmodellen, Evidenzlücken bei Symptom-Checkern und KI-Entlassbriefe.</description>
-      <guid isPermaLink="false">morgen-briefing-2026-11-19-5496417</guid>
-      <pubDate>Thu, 19 Nov 2026 06:00:00 +0100</pubDate>
-      <enclosure url="https://2anton1.github.io/morgen-briefing/audio/2026-11-19.mp3?v=5496417" length="5496417" type="audio/mpeg"/>
-      <itunes:duration>7:38</itunes:duration>
       <itunes:explicit>false</itunes:explicit>
     </item>
   </channel>

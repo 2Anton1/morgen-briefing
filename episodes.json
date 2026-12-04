@@ -1,13 +1,5 @@
 [
  {
-  "date": "2026-11-19",
-  "title": "Donnerstag, 19. November: Apps, Bias und Symptom-Checker",
-  "summary": "WHO-Fahrplan zu digitaler psychischer Gesundheit, eine Übersicht zu Verzerrungen bei Sprachmodellen, Evidenzlücken bei Symptom-Checkern und KI-Entlassbriefe.",
-  "file": "2026-11-19.mp3",
-  "bytes": 5496417,
-  "duration": 458.004898
- },
- {
   "date": "2026-11-20",
   "title": "Freitag, 20. November: Promotionsgespräch und Notfallreform",
   "summary": "Promotionsgespräch um zehn, Notfallreform im Bundesrat, eine einarmige App-Studie aus Würzburg und ein Raster für den Umgang mit KI-Halluzinationen.",
@@ -110,5 +102,13 @@
   "file": "2026-12-03.mp3",
   "bytes": 6928658,
   "duration": 577.358367
+ },
+ {
+  "date": "2026-12-04",
+  "title": "Freitag, 4. Dezember: Magdeburg, Kiew, Stromrekord, Termingarantie",
+  "summary": "Gegenkandidatin in Sachsen-Anhalt, neue Angriffe auf Kiew, Rekord an der Strombörse, Sieben-Tage-Termingarantie und wie verlässlich Chatbot-Bewertungen sind.",
+  "file": "2026-12-04.mp3",
+  "bytes": 6899506,
+  "duration": 574.92898
  }
 ]
