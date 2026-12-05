@@ -1,13 +1,5 @@
 [
  {
-  "date": "2026-11-20",
-  "title": "Freitag, 20. November: Promotionsgespräch und Notfallreform",
-  "summary": "Promotionsgespräch um zehn, Notfallreform im Bundesrat, eine einarmige App-Studie aus Würzburg und ein Raster für den Umgang mit KI-Halluzinationen.",
-  "file": "2026-11-20.mp3",
-  "bytes": 5552214,
-  "duration": 462.654694
- },
- {
   "date": "2026-11-21",
   "title": "Samstag, 21. November: Notfallreform durch, Pflegereform",
   "summary": "Notfallreform passiert den Bundesrat, Länder zur Pflegereform, KI-Regeln für Leitlinien und lückenhafte Berichte bei App-Studien.",
@@ -110,5 +102,13 @@
   "file": "2026-12-04.mp3",
   "bytes": 6899506,
   "duration": 574.92898
+ },
+ {
+  "date": "2026-12-05",
+  "title": "Samstag, 5. Dezember: Israel, OECD-Warnung, Praxis-Digitalisierung",
+  "summary": "Eisenkot vertagt die Regierungsbildung, die OECD warnt vor einer KI-Korrektur, Unfall in Sarow und Streit um Geld für digitale Praxen.",
+  "file": "2026-12-05.mp3",
+  "bytes": 5226206,
+  "duration": 435.487347
  }
 ]

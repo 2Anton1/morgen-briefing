@@ -10,7 +10,16 @@
     <itunes:block>Yes</itunes:block>
     <itunes:explicit>false</itunes:explicit>
     <itunes:category text="News"/>
-    <lastBuildDate>Fri, 04 Dec 2026 05:16:06 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 05 Dec 2026 05:16:15 +0000</lastBuildDate>
+    <item>
+      <title>Samstag, 5. Dezember: Israel, OECD-Warnung, Praxis-Digitalisierung</title>
+      <description>Eisenkot vertagt die Regierungsbildung, die OECD warnt vor einer KI-Korrektur, Unfall in Sarow und Streit um Geld für digitale Praxen.</description>
+      <guid isPermaLink="false">morgen-briefing-2026-12-05-5226206</guid>
+      <pubDate>Sat, 05 Dec 2026 06:00:00 +0100</pubDate>
+      <enclosure url="https://2anton1.github.io/morgen-briefing/audio/2026-12-05.mp3?v=5226206" length="5226206" type="audio/mpeg"/>
+      <itunes:duration>7:15</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>Freitag, 4. Dezember: Magdeburg, Kiew, Stromrekord, Termingarantie</title>
       <description>Gegenkandidatin in Sachsen-Anhalt, neue Angriffe auf Kiew, Rekord an der Strombörse, Sieben-Tage-Termingarantie und wie verlässlich Chatbot-Bewertungen sind.</description>
@@ -126,15 +135,6 @@
       <pubDate>Sat, 21 Nov 2026 06:00:00 +0100</pubDate>
       <enclosure url="https://2anton1.github.io/morgen-briefing/audio/2026-11-21.mp3?v=4572623" length="4572623" type="audio/mpeg"/>
       <itunes:duration>6:21</itunes:duration>
-      <itunes:explicit>false</itunes:explicit>
-    </item>
-    <item>
-      <title>Freitag, 20. November: Promotionsgespräch und Notfallreform</title>
-      <description>Promotionsgespräch um zehn, Notfallreform im Bundesrat, eine einarmige App-Studie aus Würzburg und ein Raster für den Umgang mit KI-Halluzinationen.</description>
-      <guid isPermaLink="false">morgen-briefing-2026-11-20-5552214</guid>
-      <pubDate>Fri, 20 Nov 2026 06:00:00 +0100</pubDate>
-      <enclosure url="https://2anton1.github.io/morgen-briefing/audio/2026-11-20.mp3?v=5552214" length="5552214" type="audio/mpeg"/>
-      <itunes:duration>7:42</itunes:duration>
       <itunes:explicit>false</itunes:explicit>
     </item>
   </channel>
