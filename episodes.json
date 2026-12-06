@@ -1,13 +1,5 @@
 [
  {
-  "date": "2026-11-21",
-  "title": "Samstag, 21. November: Notfallreform durch, Pflegereform",
-  "summary": "Notfallreform passiert den Bundesrat, Länder zur Pflegereform, KI-Regeln für Leitlinien und lückenhafte Berichte bei App-Studien.",
-  "file": "2026-11-21.mp3",
-  "bytes": 4572623,
-  "duration": 381.022041
- },
- {
   "date": "2026-11-22",
   "title": "Sonntag, 22. November: Pflegekassen-Warnung und DiGA-Studiendesign",
   "summary": "Pflegekassen warnen vor der Bundestagsanhörung vor einer Finanzlücke, adaptive Studiendesigns für das DiGA-Schnellverfahren und warum KI-Bewerter klinische Bewertung nicht ersetzen.",
@@ -110,5 +102,13 @@
   "file": "2026-12-05.mp3",
   "bytes": 5226206,
   "duration": 435.487347
+ },
+ {
+  "date": "2026-12-06",
+  "title": "Sonntag, 6. Dezember: Kaniw, Doha-Forum, KI-Kompetenz",
+  "summary": "Angriff auf das Kraftwerk Kaniw, Iran und die MI6-Chefin beim Doha-Forum, Grünen-Parteitag und ein Rahmen für KI-Kompetenz im Gesundheitswesen.",
+  "file": "2026-12-06.mp3",
+  "bytes": 5062262,
+  "duration": 421.825306
  }
 ]

@@ -10,7 +10,16 @@
     <itunes:block>Yes</itunes:block>
     <itunes:explicit>false</itunes:explicit>
     <itunes:category text="News"/>
-    <lastBuildDate>Sat, 05 Dec 2026 05:16:15 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 06 Dec 2026 05:16:08 +0000</lastBuildDate>
+    <item>
+      <title>Sonntag, 6. Dezember: Kaniw, Doha-Forum, KI-Kompetenz</title>
+      <description>Angriff auf das Kraftwerk Kaniw, Iran und die MI6-Chefin beim Doha-Forum, Grünen-Parteitag und ein Rahmen für KI-Kompetenz im Gesundheitswesen.</description>
+      <guid isPermaLink="false">morgen-briefing-2026-12-06-5062262</guid>
+      <pubDate>Sun, 06 Dec 2026 06:00:00 +0100</pubDate>
+      <enclosure url="https://2anton1.github.io/morgen-briefing/audio/2026-12-06.mp3?v=5062262" length="5062262" type="audio/mpeg"/>
+      <itunes:duration>7:01</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>Samstag, 5. Dezember: Israel, OECD-Warnung, Praxis-Digitalisierung</title>
       <description>Eisenkot vertagt die Regierungsbildung, die OECD warnt vor einer KI-Korrektur, Unfall in Sarow und Streit um Geld für digitale Praxen.</description>
@@ -126,15 +135,6 @@
       <pubDate>Sun, 22 Nov 2026 06:00:00 +0100</pubDate>
       <enclosure url="https://2anton1.github.io/morgen-briefing/audio/2026-11-22.mp3?v=4053517" length="4053517" type="audio/mpeg"/>
       <itunes:duration>5:37</itunes:duration>
-      <itunes:explicit>false</itunes:explicit>
-    </item>
-    <item>
-      <title>Samstag, 21. November: Notfallreform durch, Pflegereform</title>
-      <description>Notfallreform passiert den Bundesrat, Länder zur Pflegereform, KI-Regeln für Leitlinien und lückenhafte Berichte bei App-Studien.</description>
-      <guid isPermaLink="false">morgen-briefing-2026-11-21-4572623</guid>
-      <pubDate>Sat, 21 Nov 2026 06:00:00 +0100</pubDate>
-      <enclosure url="https://2anton1.github.io/morgen-briefing/audio/2026-11-21.mp3?v=4572623" length="4572623" type="audio/mpeg"/>
-      <itunes:duration>6:21</itunes:duration>
       <itunes:explicit>false</itunes:explicit>
     </item>
   </channel>
