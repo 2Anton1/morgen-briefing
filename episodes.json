@@ -1,13 +1,5 @@
 [
  {
-  "date": "2026-11-22",
-  "title": "Sonntag, 22. November: Pflegekassen-Warnung und DiGA-Studiendesign",
-  "summary": "Pflegekassen warnen vor der Bundestagsanhörung vor einer Finanzlücke, adaptive Studiendesigns für das DiGA-Schnellverfahren und warum KI-Bewerter klinische Bewertung nicht ersetzen.",
-  "file": "2026-11-22.mp3",
-  "bytes": 4053517,
-  "duration": 337.763265
- },
- {
   "date": "2026-11-23",
   "title": "Montag, 23. November: Klimagipfel gescheitert, Nato berät",
   "summary": "Die Klimakonferenz in Antalya endet ohne Erklärung, die Nato berät über russische Raketen über Polen, Haushaltswoche im Bundestag und eine Studie zur Vorausplanung.",
@@ -110,5 +102,13 @@
   "file": "2026-12-06.mp3",
   "bytes": 5062262,
   "duration": 421.825306
+ },
+ {
+  "date": "2026-12-07",
+  "title": "Montag, 7. Dezember: Magdeburg-Wahl, Eisenkot, Rüstungsrekord",
+  "summary": "Vor der Ministerpräsidentenwahl in Sachsen-Anhalt, Eisenkots Regierung, Eigenbeschuss bei Hormus, SIPRI-Rekord und zwei Studien zu KI als Methode.",
+  "file": "2026-12-07.mp3",
+  "bytes": 6276015,
+  "duration": 522.971429
  }
 ]
