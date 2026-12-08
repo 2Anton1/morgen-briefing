@@ -10,7 +10,16 @@
     <itunes:block>Yes</itunes:block>
     <itunes:explicit>false</itunes:explicit>
     <itunes:category text="News"/>
-    <lastBuildDate>Mon, 07 Dec 2026 05:16:41 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 08 Dec 2026 05:16:16 +0000</lastBuildDate>
+    <item>
+      <title>Dienstag, 8. Dezember: Magdeburg-Wahl, Kriegsrecht, Facharzt-Wartezeiten</title>
+      <description>Neue Lage vor der Ministerpräsidentenwahl in Magdeburg, 133 Staaten bekennen sich zum humanitären Völkerrecht, längere Wartezeiten beim Facharzt und eine Studie zur Vorausplanung bei Herzschwäche.</description>
+      <guid isPermaLink="false">morgen-briefing-2026-12-08-6489801</guid>
+      <pubDate>Tue, 08 Dec 2026 06:00:00 +0100</pubDate>
+      <enclosure url="https://2anton1.github.io/morgen-briefing/audio/2026-12-08.mp3?v=6489801" length="6489801" type="audio/mpeg"/>
+      <itunes:duration>9:00</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>Montag, 7. Dezember: Magdeburg-Wahl, Eisenkot, Rüstungsrekord</title>
       <description>Vor der Ministerpräsidentenwahl in Sachsen-Anhalt, Eisenkots Regierung, Eigenbeschuss bei Hormus, SIPRI-Rekord und zwei Studien zu KI als Methode.</description>
@@ -126,15 +135,6 @@
       <pubDate>Tue, 24 Nov 2026 06:00:00 +0100</pubDate>
       <enclosure url="https://2anton1.github.io/morgen-briefing/audio/2026-11-24.mp3?v=7295731" length="7295731" type="audio/mpeg"/>
       <itunes:duration>10:07</itunes:duration>
-      <itunes:explicit>false</itunes:explicit>
-    </item>
-    <item>
-      <title>Montag, 23. November: Klimagipfel gescheitert, Nato berät</title>
-      <description>Die Klimakonferenz in Antalya endet ohne Erklärung, die Nato berät über russische Raketen über Polen, Haushaltswoche im Bundestag und eine Studie zur Vorausplanung.</description>
-      <guid isPermaLink="false">morgen-briefing-2026-11-23-6391372</guid>
-      <pubDate>Mon, 23 Nov 2026 06:00:00 +0100</pubDate>
-      <enclosure url="https://2anton1.github.io/morgen-briefing/audio/2026-11-23.mp3?v=6391372" length="6391372" type="audio/mpeg"/>
-      <itunes:duration>8:52</itunes:duration>
       <itunes:explicit>false</itunes:explicit>
     </item>
   </channel>
