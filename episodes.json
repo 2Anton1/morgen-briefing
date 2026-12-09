@@ -1,13 +1,5 @@
 [
  {
-  "date": "2026-11-24",
-  "title": "Dienstag, 24. November: Korvette, Nvidia, Gesundheitsetat",
-  "summary": "Ukraine versenkt russische Korvette vor Libyen, Nvidia holt Huang zurück, der Bundestag berät den Gesundheitsetat und eine Studie testet Vorurteile in medizinischen Sprachmodellen.",
-  "file": "2026-11-24.mp3",
-  "bytes": 7295731,
-  "duration": 607.947755
- },
- {
   "date": "2026-11-25",
   "title": "Mittwoch, 25. November: Estland, Pflegereform, KI-Evidenz",
   "summary": "Angriff auf Saporischschja, Estland schließt die Grenze zu Russland, Anhörung zur Pflegereform, Linnemann zu Gesundheitsdaten und eine Übersicht zu Sprachmodellen in der Notaufnahme.",
@@ -110,5 +102,13 @@
   "file": "2026-12-08.mp3",
   "bytes": 6489801,
   "duration": 540.786939
+ },
+ {
+  "date": "2026-12-09",
+  "title": "Mittwoch, 9. Dezember: AfD-Regierung, Ärzteprozess, DiGA-Rezepte",
+  "summary": "Siegmund ist Ministerpräsident in Sachsen-Anhalt, 80 Jahre Nürnberger Ärzteprozess, wenig eingelöste DiGA-Rezepte und eine Studie zu Vorausplanung auf der Intensivstation.",
+  "file": "2026-12-09.mp3",
+  "bytes": 5817723,
+  "duration": 484.780408
  }
 ]
