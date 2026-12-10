@@ -1,13 +1,5 @@
 [
  {
-  "date": "2026-11-25",
-  "title": "Mittwoch, 25. November: Estland, Pflegereform, KI-Evidenz",
-  "summary": "Angriff auf Saporischschja, Estland schließt die Grenze zu Russland, Anhörung zur Pflegereform, Linnemann zu Gesundheitsdaten und eine Übersicht zu Sprachmodellen in der Notaufnahme.",
-  "file": "2026-11-25.mp3",
-  "bytes": 6086993,
-  "duration": 507.219592
- },
- {
   "date": "2026-11-26",
   "title": "Donnerstag, 26. November: Zölle, EU-Gipfel, Ärzte-Plattform",
   "summary": "Neue US-Zollvorschläge, Streit um den EU-Finanzrahmen, Angriff auf Kiew und eine ärztliche Terminplattform – dazu Bewertung digitaler Medizinprodukte.",
@@ -110,5 +102,13 @@
   "file": "2026-12-09.mp3",
   "bytes": 5817723,
   "duration": 484.780408
+ },
+ {
+  "date": "2026-12-10",
+  "title": "Donnerstag, 10. Dezember: Organspende, Eisenkot-Abstimmung, Siegmund bei MPK",
+  "summary": "Der Bundestag beschließt die Widerspruchslösung bei der Organspende, Israel stimmt über Eisenkots Regierung ab, Siegmund erstmals in der Ministerpräsidentenrunde, dazu Studien zu Englands Opt-out und DiGA-Interoperabilität.",
+  "file": "2026-12-10.mp3",
+  "bytes": 6506415,
+  "duration": 542.171429
  }
 ]
