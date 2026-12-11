@@ -1,13 +1,5 @@
 [
  {
-  "date": "2026-11-26",
-  "title": "Donnerstag, 26. November: Zölle, EU-Gipfel, Ärzte-Plattform",
-  "summary": "Neue US-Zollvorschläge, Streit um den EU-Finanzrahmen, Angriff auf Kiew und eine ärztliche Terminplattform – dazu Bewertung digitaler Medizinprodukte.",
-  "file": "2026-11-26.mp3",
-  "bytes": 6538703,
-  "duration": 544.862041
- },
- {
   "date": "2026-11-27",
   "title": "Freitag, 27. November: EU-Patt, Metall-Tarif, Spanien-Wahl",
   "summary": "EU-Haushaltsgipfel ohne Einigung, neuer EZB-Kandidat, Tarifabschluss Metall, Wahl in Spanien und der Präventionsbericht – dazu Cochrane zur Vorausplanung bei Kindern.",
@@ -110,5 +102,13 @@
   "file": "2026-12-10.mp3",
   "bytes": 6506415,
   "duration": 542.171429
+ },
+ {
+  "date": "2026-12-11",
+  "title": "Freitag, 11. Dezember: Eisenkot vereidigt, Pflegereform, Siegmund isoliert",
+  "summary": "Israel hat mit Eisenkot einen neuen Regierungschef, der Bundestag stimmt über die Pflegereform ab, Siegmund stellt sich bei der Ländertagung gegen Ukraine-Hilfe, dazu ein Sprachmodell, das Patientenwünsche in Akten findet.",
+  "file": "2026-12-11.mp3",
+  "bytes": 7320495,
+  "duration": 610.011429
  }
 ]
