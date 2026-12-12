@@ -1,13 +1,5 @@
 [
  {
-  "date": "2026-11-27",
-  "title": "Freitag, 27. November: EU-Patt, Metall-Tarif, Spanien-Wahl",
-  "summary": "EU-Haushaltsgipfel ohne Einigung, neuer EZB-Kandidat, Tarifabschluss Metall, Wahl in Spanien und der Präventionsbericht – dazu Cochrane zur Vorausplanung bei Kindern.",
-  "file": "2026-11-27.mp3",
-  "bytes": 6977873,
-  "duration": 581.459592
- },
- {
   "date": "2026-11-29",
   "title": "Sonntag, 29. November: Spanien-Wahl, BSW-Bruch, Vorausplanung",
   "summary": "Spanien wählt, das BSW verliert Mitgründer im Streit um die AfD, die Rente spaltet die Koalition, und zwei neue Arbeiten zur digitalen Vorausplanung.",
@@ -110,5 +102,13 @@
   "file": "2026-12-11.mp3",
   "bytes": 7320495,
   "duration": 610.011429
+ },
+ {
+  "date": "2026-12-12",
+  "title": "Samstag, 12. Dezember: Feuerpausen, Arzneimittelgesetz, Pflegereform",
+  "summary": "Feuerpausen über Neujahr und orthodoxe Weihnachten, das EU-Gesetz gegen Arzneimittelengpässe, Pflegereform und Wohngeld-Nullrunde, dazu ein Text über die Zukunft der DiGA.",
+  "file": "2026-12-12.mp3",
+  "bytes": 4539708,
+  "duration": 378.279184
  }
 ]

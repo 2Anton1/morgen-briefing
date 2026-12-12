@@ -10,7 +10,16 @@
     <itunes:block>Yes</itunes:block>
     <itunes:explicit>false</itunes:explicit>
     <itunes:category text="News"/>
-    <lastBuildDate>Fri, 11 Dec 2026 05:16:56 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 12 Dec 2026 05:15:43 +0000</lastBuildDate>
+    <item>
+      <title>Samstag, 12. Dezember: Feuerpausen, Arzneimittelgesetz, Pflegereform</title>
+      <description>Feuerpausen über Neujahr und orthodoxe Weihnachten, das EU-Gesetz gegen Arzneimittelengpässe, Pflegereform und Wohngeld-Nullrunde, dazu ein Text über die Zukunft der DiGA.</description>
+      <guid isPermaLink="false">morgen-briefing-2026-12-12-4539708</guid>
+      <pubDate>Sat, 12 Dec 2026 06:00:00 +0100</pubDate>
+      <enclosure url="https://2anton1.github.io/morgen-briefing/audio/2026-12-12.mp3?v=4539708" length="4539708" type="audio/mpeg"/>
+      <itunes:duration>6:18</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>Freitag, 11. Dezember: Eisenkot vereidigt, Pflegereform, Siegmund isoliert</title>
       <description>Israel hat mit Eisenkot einen neuen Regierungschef, der Bundestag stimmt über die Pflegereform ab, Siegmund stellt sich bei der Ländertagung gegen Ukraine-Hilfe, dazu ein Sprachmodell, das Patientenwünsche in Akten findet.</description>
@@ -126,15 +135,6 @@
       <pubDate>Sun, 29 Nov 2026 06:00:00 +0100</pubDate>
       <enclosure url="https://2anton1.github.io/morgen-briefing/audio/2026-11-29.mp3?v=5010539" length="5010539" type="audio/mpeg"/>
       <itunes:duration>6:57</itunes:duration>
-      <itunes:explicit>false</itunes:explicit>
-    </item>
-    <item>
-      <title>Freitag, 27. November: EU-Patt, Metall-Tarif, Spanien-Wahl</title>
-      <description>EU-Haushaltsgipfel ohne Einigung, neuer EZB-Kandidat, Tarifabschluss Metall, Wahl in Spanien und der Präventionsbericht – dazu Cochrane zur Vorausplanung bei Kindern.</description>
-      <guid isPermaLink="false">morgen-briefing-2026-11-27-6977873</guid>
-      <pubDate>Fri, 27 Nov 2026 06:00:00 +0100</pubDate>
-      <enclosure url="https://2anton1.github.io/morgen-briefing/audio/2026-11-27.mp3?v=6977873" length="6977873" type="audio/mpeg"/>
-      <itunes:duration>9:41</itunes:duration>
       <itunes:explicit>false</itunes:explicit>
     </item>
   </channel>
