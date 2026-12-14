@@ -1,13 +1,5 @@
 [
  {
-  "date": "2026-11-30",
-  "title": "Montag, 30. November: Rechtsruck in Spanien, Pflegereform",
-  "summary": "Spanien nach der Wahl, Selenskyjs Waffenstillstandssignal, Gaza-Pilottruppe, Länder-Widerstand gegen die Pflegereform und eine Studie zu demografischen Profilen in KI-Empfehlungen.",
-  "file": "2026-11-30.mp3",
-  "bytes": 6614562,
-  "duration": 551.183673
- },
- {
   "date": "2026-12-01",
   "title": "Dienstag, 1. Dezember: Energiepaket, Sarkozy-Urteil, Welt-Aids-Tag",
   "summary": "Koalition einigt sich auf EEG und Netzpaket, Sarkozys Haftstrafe bestätigt, Inflation und Impfschaden-Urteil, Europa verfehlt HIV-Ziel, Meta-Analyse zu KI-Therapie.",
@@ -110,5 +102,13 @@
   "file": "2026-12-13.mp3",
   "bytes": 4669485,
   "duration": 389.093878
+ },
+ {
+  "date": "2026-12-14",
+  "title": "Montag, 14. Dezember: G20, Sanktionen, SPD-Wechsel",
+  "summary": "G20-Gipfel in Miami mit Merz-Xi-Treffen, neues EU-Sanktionspaket, Klingbeils Rückzug von der SPD-Spitze und erfundene Quellen bei KI-Werkzeugen.",
+  "file": "2026-12-14.mp3",
+  "bytes": 6051885,
+  "duration": 504.293878
  }
 ]

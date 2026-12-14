@@ -10,7 +10,16 @@
     <itunes:block>Yes</itunes:block>
     <itunes:explicit>false</itunes:explicit>
     <itunes:category text="News"/>
-    <lastBuildDate>Sun, 13 Dec 2026 05:15:36 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 14 Dec 2026 05:15:43 +0000</lastBuildDate>
+    <item>
+      <title>Montag, 14. Dezember: G20, Sanktionen, SPD-Wechsel</title>
+      <description>G20-Gipfel in Miami mit Merz-Xi-Treffen, neues EU-Sanktionspaket, Klingbeils Rückzug von der SPD-Spitze und erfundene Quellen bei KI-Werkzeugen.</description>
+      <guid isPermaLink="false">morgen-briefing-2026-12-14-6051885</guid>
+      <pubDate>Mon, 14 Dec 2026 06:00:00 +0100</pubDate>
+      <enclosure url="https://2anton1.github.io/morgen-briefing/audio/2026-12-14.mp3?v=6051885" length="6051885" type="audio/mpeg"/>
+      <itunes:duration>8:24</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>Sonntag, 13. Dezember: Explosion in Serbien, Belgien, G20</title>
       <description>Explosion in einer serbischen Sprengstofffabrik, Rücktritt der belgischen Regierung, Druck auf Kiew vor dem G20-Gipfel und zwei Studien zu DiGA und KI-Bias.</description>
@@ -126,15 +135,6 @@
       <pubDate>Tue, 01 Dec 2026 06:00:00 +0100</pubDate>
       <enclosure url="https://2anton1.github.io/morgen-briefing/audio/2026-12-01.mp3?v=6339336" length="6339336" type="audio/mpeg"/>
       <itunes:duration>8:48</itunes:duration>
-      <itunes:explicit>false</itunes:explicit>
-    </item>
-    <item>
-      <title>Montag, 30. November: Rechtsruck in Spanien, Pflegereform</title>
-      <description>Spanien nach der Wahl, Selenskyjs Waffenstillstandssignal, Gaza-Pilottruppe, Länder-Widerstand gegen die Pflegereform und eine Studie zu demografischen Profilen in KI-Empfehlungen.</description>
-      <guid isPermaLink="false">morgen-briefing-2026-11-30-6614562</guid>
-      <pubDate>Mon, 30 Nov 2026 06:00:00 +0100</pubDate>
-      <enclosure url="https://2anton1.github.io/morgen-briefing/audio/2026-11-30.mp3?v=6614562" length="6614562" type="audio/mpeg"/>
-      <itunes:duration>9:11</itunes:duration>
       <itunes:explicit>false</itunes:explicit>
     </item>
   </channel>
