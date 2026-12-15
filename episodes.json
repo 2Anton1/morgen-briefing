@@ -1,13 +1,5 @@
 [
  {
-  "date": "2026-12-01",
-  "title": "Dienstag, 1. Dezember: Energiepaket, Sarkozy-Urteil, Welt-Aids-Tag",
-  "summary": "Koalition einigt sich auf EEG und Netzpaket, Sarkozys Haftstrafe bestätigt, Inflation und Impfschaden-Urteil, Europa verfehlt HIV-Ziel, Meta-Analyse zu KI-Therapie.",
-  "file": "2026-12-01.mp3",
-  "bytes": 6339336,
-  "duration": 528.248163
- },
- {
   "date": "2026-12-02",
   "title": "Mittwoch, 2. Dezember: Ford-Aus, Spritpreisdeckel, Magdeburg",
   "summary": "Ford beendet die Autoproduktion in Köln, das Kabinett berät den Spritpreisdeckel, Magdeburg vor der Ministerpräsidentenwahl, Kim in Peking und was KI-Kompetenz im Gesundheitswesen heißt.",
@@ -110,5 +102,13 @@
   "file": "2026-12-14.mp3",
   "bytes": 6051885,
   "duration": 504.293878
+ },
+ {
+  "date": "2026-12-15",
+  "title": "Dienstag, 15. Dezember: Putin beim G20, Mietwucher",
+  "summary": "Putins Videoauftritt beim G20-Gipfel, politische Einigung auf das 22. Sanktionspaket, Vorschläge gegen Mietwucher und neue Studien zu DiGA-Nutzung und Sprachmodellen in der qualitativen Forschung.",
+  "file": "2026-12-15.mp3",
+  "bytes": 7376920,
+  "duration": 614.713469
  }
 ]

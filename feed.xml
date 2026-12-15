@@ -10,7 +10,16 @@
     <itunes:block>Yes</itunes:block>
     <itunes:explicit>false</itunes:explicit>
     <itunes:category text="News"/>
-    <lastBuildDate>Mon, 14 Dec 2026 05:15:43 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 15 Dec 2026 05:16:40 +0000</lastBuildDate>
+    <item>
+      <title>Dienstag, 15. Dezember: Putin beim G20, Mietwucher</title>
+      <description>Putins Videoauftritt beim G20-Gipfel, politische Einigung auf das 22. Sanktionspaket, Vorschläge gegen Mietwucher und neue Studien zu DiGA-Nutzung und Sprachmodellen in der qualitativen Forschung.</description>
+      <guid isPermaLink="false">morgen-briefing-2026-12-15-7376920</guid>
+      <pubDate>Tue, 15 Dec 2026 06:00:00 +0100</pubDate>
+      <enclosure url="https://2anton1.github.io/morgen-briefing/audio/2026-12-15.mp3?v=7376920" length="7376920" type="audio/mpeg"/>
+      <itunes:duration>10:14</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>Montag, 14. Dezember: G20, Sanktionen, SPD-Wechsel</title>
       <description>G20-Gipfel in Miami mit Merz-Xi-Treffen, neues EU-Sanktionspaket, Klingbeils Rückzug von der SPD-Spitze und erfundene Quellen bei KI-Werkzeugen.</description>
@@ -126,15 +135,6 @@
       <pubDate>Wed, 02 Dec 2026 06:00:00 +0100</pubDate>
       <enclosure url="https://2anton1.github.io/morgen-briefing/audio/2026-12-02.mp3?v=7065958" length="7065958" type="audio/mpeg"/>
       <itunes:duration>9:48</itunes:duration>
-      <itunes:explicit>false</itunes:explicit>
-    </item>
-    <item>
-      <title>Dienstag, 1. Dezember: Energiepaket, Sarkozy-Urteil, Welt-Aids-Tag</title>
-      <description>Koalition einigt sich auf EEG und Netzpaket, Sarkozys Haftstrafe bestätigt, Inflation und Impfschaden-Urteil, Europa verfehlt HIV-Ziel, Meta-Analyse zu KI-Therapie.</description>
-      <guid isPermaLink="false">morgen-briefing-2026-12-01-6339336</guid>
-      <pubDate>Tue, 01 Dec 2026 06:00:00 +0100</pubDate>
-      <enclosure url="https://2anton1.github.io/morgen-briefing/audio/2026-12-01.mp3?v=6339336" length="6339336" type="audio/mpeg"/>
-      <itunes:duration>8:48</itunes:duration>
       <itunes:explicit>false</itunes:explicit>
     </item>
   </channel>
