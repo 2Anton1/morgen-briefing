@@ -1,13 +1,5 @@
 [
  {
-  "date": "2026-12-02",
-  "title": "Mittwoch, 2. Dezember: Ford-Aus, Spritpreisdeckel, Magdeburg",
-  "summary": "Ford beendet die Autoproduktion in Köln, das Kabinett berät den Spritpreisdeckel, Magdeburg vor der Ministerpräsidentenwahl, Kim in Peking und was KI-Kompetenz im Gesundheitswesen heißt.",
-  "file": "2026-12-02.mp3",
-  "bytes": 7065958,
-  "duration": 588.8
- },
- {
   "date": "2026-12-03",
   "title": "Donnerstag, 3. Dezember: Spritpreisdeckel, Hilfsmittelgesetz, Kiew",
   "summary": "Der Spritpreisdeckel ist beschlossen, das Kabinett will Bürokratie im Gesundheitswesen abbauen, Angriffe auf Kiew treffen die deutsche Botschaft, Merkel warnt vor der Wahl in Magdeburg und eine Studie zu Anstößen für Gespräche am Lebensende.",
@@ -110,5 +102,13 @@
   "file": "2026-12-15.mp3",
   "bytes": 7376920,
   "duration": 614.713469
+ },
+ {
+  "date": "2026-12-16",
+  "title": "Mittwoch, 16. Dezember: G20-Erklärung, Kassenreform, Gefangenenaustausch",
+  "summary": "Die G20-Erklärung ohne Klima und Ukraine, der größte Gefangenenaustausch des Krieges, 76 Reformvorschläge der Finanzkommission Gesundheit und was synthetische Befragte taugen.",
+  "file": "2026-12-16.mp3",
+  "bytes": 7343378,
+  "duration": 611.918367
  }
 ]

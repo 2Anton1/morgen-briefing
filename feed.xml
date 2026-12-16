@@ -10,7 +10,16 @@
     <itunes:block>Yes</itunes:block>
     <itunes:explicit>false</itunes:explicit>
     <itunes:category text="News"/>
-    <lastBuildDate>Tue, 15 Dec 2026 05:16:40 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 16 Dec 2026 05:16:27 +0000</lastBuildDate>
+    <item>
+      <title>Mittwoch, 16. Dezember: G20-Erklärung, Kassenreform, Gefangenenaustausch</title>
+      <description>Die G20-Erklärung ohne Klima und Ukraine, der größte Gefangenenaustausch des Krieges, 76 Reformvorschläge der Finanzkommission Gesundheit und was synthetische Befragte taugen.</description>
+      <guid isPermaLink="false">morgen-briefing-2026-12-16-7343378</guid>
+      <pubDate>Wed, 16 Dec 2026 06:00:00 +0100</pubDate>
+      <enclosure url="https://2anton1.github.io/morgen-briefing/audio/2026-12-16.mp3?v=7343378" length="7343378" type="audio/mpeg"/>
+      <itunes:duration>10:11</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>Dienstag, 15. Dezember: Putin beim G20, Mietwucher</title>
       <description>Putins Videoauftritt beim G20-Gipfel, politische Einigung auf das 22. Sanktionspaket, Vorschläge gegen Mietwucher und neue Studien zu DiGA-Nutzung und Sprachmodellen in der qualitativen Forschung.</description>
@@ -126,15 +135,6 @@
       <pubDate>Thu, 03 Dec 2026 06:00:00 +0100</pubDate>
       <enclosure url="https://2anton1.github.io/morgen-briefing/audio/2026-12-03.mp3?v=6928658" length="6928658" type="audio/mpeg"/>
       <itunes:duration>9:37</itunes:duration>
-      <itunes:explicit>false</itunes:explicit>
-    </item>
-    <item>
-      <title>Mittwoch, 2. Dezember: Ford-Aus, Spritpreisdeckel, Magdeburg</title>
-      <description>Ford beendet die Autoproduktion in Köln, das Kabinett berät den Spritpreisdeckel, Magdeburg vor der Ministerpräsidentenwahl, Kim in Peking und was KI-Kompetenz im Gesundheitswesen heißt.</description>
-      <guid isPermaLink="false">morgen-briefing-2026-12-02-7065958</guid>
-      <pubDate>Wed, 02 Dec 2026 06:00:00 +0100</pubDate>
-      <enclosure url="https://2anton1.github.io/morgen-briefing/audio/2026-12-02.mp3?v=7065958" length="7065958" type="audio/mpeg"/>
-      <itunes:duration>9:48</itunes:duration>
       <itunes:explicit>false</itunes:explicit>
     </item>
   </channel>
