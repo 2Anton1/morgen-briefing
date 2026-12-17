@@ -1,13 +1,5 @@
 [
  {
-  "date": "2026-12-03",
-  "title": "Donnerstag, 3. Dezember: Spritpreisdeckel, Hilfsmittelgesetz, Kiew",
-  "summary": "Der Spritpreisdeckel ist beschlossen, das Kabinett will Bürokratie im Gesundheitswesen abbauen, Angriffe auf Kiew treffen die deutsche Botschaft, Merkel warnt vor der Wahl in Magdeburg und eine Studie zu Anstößen für Gespräche am Lebensende.",
-  "file": "2026-12-03.mp3",
-  "bytes": 6928658,
-  "duration": 577.358367
- },
- {
   "date": "2026-12-04",
   "title": "Freitag, 4. Dezember: Magdeburg, Kiew, Stromrekord, Termingarantie",
   "summary": "Gegenkandidatin in Sachsen-Anhalt, neue Angriffe auf Kiew, Rekord an der Strombörse, Sieben-Tage-Termingarantie und wie verlässlich Chatbot-Bewertungen sind.",
@@ -110,5 +102,13 @@
   "file": "2026-12-16.mp3",
   "bytes": 7343378,
   "duration": 611.918367
+ },
+ {
+  "date": "2026-12-17",
+  "title": "Donnerstag, 17. Dezember: EU-Gipfel, Indien-Abkommen, Rundfunkverträge",
+  "summary": "Selenskyj beim EU-Gipfel und Ungarns Einlenken, Handelsabkommen mit Indien, Landtagsbeschluss zu den Rundfunkverträgen, Medizinregistergesetz und eine kritische Bilanz zu KI-Medikamentenempfehlungen.",
+  "file": "2026-12-17.mp3",
+  "bytes": 7311718,
+  "duration": 609.28
  }
 ]

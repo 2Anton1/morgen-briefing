@@ -10,7 +10,16 @@
     <itunes:block>Yes</itunes:block>
     <itunes:explicit>false</itunes:explicit>
     <itunes:category text="News"/>
-    <lastBuildDate>Wed, 16 Dec 2026 05:16:27 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 17 Dec 2026 05:17:13 +0000</lastBuildDate>
+    <item>
+      <title>Donnerstag, 17. Dezember: EU-Gipfel, Indien-Abkommen, Rundfunkverträge</title>
+      <description>Selenskyj beim EU-Gipfel und Ungarns Einlenken, Handelsabkommen mit Indien, Landtagsbeschluss zu den Rundfunkverträgen, Medizinregistergesetz und eine kritische Bilanz zu KI-Medikamentenempfehlungen.</description>
+      <guid isPermaLink="false">morgen-briefing-2026-12-17-7311718</guid>
+      <pubDate>Thu, 17 Dec 2026 06:00:00 +0100</pubDate>
+      <enclosure url="https://2anton1.github.io/morgen-briefing/audio/2026-12-17.mp3?v=7311718" length="7311718" type="audio/mpeg"/>
+      <itunes:duration>10:09</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>Mittwoch, 16. Dezember: G20-Erklärung, Kassenreform, Gefangenenaustausch</title>
       <description>Die G20-Erklärung ohne Klima und Ukraine, der größte Gefangenenaustausch des Krieges, 76 Reformvorschläge der Finanzkommission Gesundheit und was synthetische Befragte taugen.</description>
@@ -126,15 +135,6 @@
       <pubDate>Fri, 04 Dec 2026 06:00:00 +0100</pubDate>
       <enclosure url="https://2anton1.github.io/morgen-briefing/audio/2026-12-04.mp3?v=6899506" length="6899506" type="audio/mpeg"/>
       <itunes:duration>9:34</itunes:duration>
-      <itunes:explicit>false</itunes:explicit>
-    </item>
-    <item>
-      <title>Donnerstag, 3. Dezember: Spritpreisdeckel, Hilfsmittelgesetz, Kiew</title>
-      <description>Der Spritpreisdeckel ist beschlossen, das Kabinett will Bürokratie im Gesundheitswesen abbauen, Angriffe auf Kiew treffen die deutsche Botschaft, Merkel warnt vor der Wahl in Magdeburg und eine Studie zu Anstößen für Gespräche am Lebensende.</description>
-      <guid isPermaLink="false">morgen-briefing-2026-12-03-6928658</guid>
-      <pubDate>Thu, 03 Dec 2026 06:00:00 +0100</pubDate>
-      <enclosure url="https://2anton1.github.io/morgen-briefing/audio/2026-12-03.mp3?v=6928658" length="6928658" type="audio/mpeg"/>
-      <itunes:duration>9:37</itunes:duration>
       <itunes:explicit>false</itunes:explicit>
     </item>
   </channel>
