@@ -1,13 +1,5 @@
 [
  {
-  "date": "2026-12-04",
-  "title": "Freitag, 4. Dezember: Magdeburg, Kiew, Stromrekord, Termingarantie",
-  "summary": "Gegenkandidatin in Sachsen-Anhalt, neue Angriffe auf Kiew, Rekord an der Strombörse, Sieben-Tage-Termingarantie und wie verlässlich Chatbot-Bewertungen sind.",
-  "file": "2026-12-04.mp3",
-  "bytes": 6899506,
-  "duration": 574.92898
- },
- {
   "date": "2026-12-05",
   "title": "Samstag, 5. Dezember: Israel, OECD-Warnung, Praxis-Digitalisierung",
   "summary": "Eisenkot vertagt die Regierungsbildung, die OECD warnt vor einer KI-Korrektur, Unfall in Sarow und Streit um Geld für digitale Praxen.",
@@ -110,5 +102,13 @@
   "file": "2026-12-17.mp3",
   "bytes": 7311718,
   "duration": 609.28
+ },
+ {
+  "date": "2026-12-18",
+  "title": "Freitag, 18. Dezember: EZB-Zinsen, TikTok-Strafe, Diskriminierungsschutz",
+  "summary": "EZB erhöht die Zinsen, EU bestraft TikTok für Suchtdesign, AGG-Reform erfasst Algorithmen, und eine Studie zeigt, wer DiGA wirklich nutzt.",
+  "file": "2026-12-18.mp3",
+  "bytes": 6400463,
+  "duration": 533.342041
  }
 ]

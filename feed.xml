@@ -10,7 +10,16 @@
     <itunes:block>Yes</itunes:block>
     <itunes:explicit>false</itunes:explicit>
     <itunes:category text="News"/>
-    <lastBuildDate>Thu, 17 Dec 2026 05:17:13 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 18 Dec 2026 05:16:36 +0000</lastBuildDate>
+    <item>
+      <title>Freitag, 18. Dezember: EZB-Zinsen, TikTok-Strafe, Diskriminierungsschutz</title>
+      <description>EZB erhöht die Zinsen, EU bestraft TikTok für Suchtdesign, AGG-Reform erfasst Algorithmen, und eine Studie zeigt, wer DiGA wirklich nutzt.</description>
+      <guid isPermaLink="false">morgen-briefing-2026-12-18-6400463</guid>
+      <pubDate>Fri, 18 Dec 2026 06:00:00 +0100</pubDate>
+      <enclosure url="https://2anton1.github.io/morgen-briefing/audio/2026-12-18.mp3?v=6400463" length="6400463" type="audio/mpeg"/>
+      <itunes:duration>8:53</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>Donnerstag, 17. Dezember: EU-Gipfel, Indien-Abkommen, Rundfunkverträge</title>
       <description>Selenskyj beim EU-Gipfel und Ungarns Einlenken, Handelsabkommen mit Indien, Landtagsbeschluss zu den Rundfunkverträgen, Medizinregistergesetz und eine kritische Bilanz zu KI-Medikamentenempfehlungen.</description>
@@ -126,15 +135,6 @@
       <pubDate>Sat, 05 Dec 2026 06:00:00 +0100</pubDate>
       <enclosure url="https://2anton1.github.io/morgen-briefing/audio/2026-12-05.mp3?v=5226206" length="5226206" type="audio/mpeg"/>
       <itunes:duration>7:15</itunes:duration>
-      <itunes:explicit>false</itunes:explicit>
-    </item>
-    <item>
-      <title>Freitag, 4. Dezember: Magdeburg, Kiew, Stromrekord, Termingarantie</title>
-      <description>Gegenkandidatin in Sachsen-Anhalt, neue Angriffe auf Kiew, Rekord an der Strombörse, Sieben-Tage-Termingarantie und wie verlässlich Chatbot-Bewertungen sind.</description>
-      <guid isPermaLink="false">morgen-briefing-2026-12-04-6899506</guid>
-      <pubDate>Fri, 04 Dec 2026 06:00:00 +0100</pubDate>
-      <enclosure url="https://2anton1.github.io/morgen-briefing/audio/2026-12-04.mp3?v=6899506" length="6899506" type="audio/mpeg"/>
-      <itunes:duration>9:34</itunes:duration>
       <itunes:explicit>false</itunes:explicit>
     </item>
   </channel>
