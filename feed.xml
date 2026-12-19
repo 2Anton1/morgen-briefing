@@ -10,7 +10,16 @@
     <itunes:block>Yes</itunes:block>
     <itunes:explicit>false</itunes:explicit>
     <itunes:category text="News"/>
-    <lastBuildDate>Fri, 18 Dec 2026 05:16:36 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 19 Dec 2026 05:16:26 +0000</lastBuildDate>
+    <item>
+      <title>Samstag, 19. Dezember: Breitscheidplatz, Bundesrat, Medizinregister</title>
+      <description>Zehn Jahre nach dem Anschlag am Breitscheidplatz, Pflegereform und AfD-Prüfung im Bundesrat, das neue Medizinregistergesetz und warum KI-Konsens trügen kann.</description>
+      <guid isPermaLink="false">morgen-briefing-2026-12-19-4440965</guid>
+      <pubDate>Sat, 19 Dec 2026 06:00:00 +0100</pubDate>
+      <enclosure url="https://2anton1.github.io/morgen-briefing/audio/2026-12-19.mp3?v=4440965" length="4440965" type="audio/mpeg"/>
+      <itunes:duration>6:10</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>Freitag, 18. Dezember: EZB-Zinsen, TikTok-Strafe, Diskriminierungsschutz</title>
       <description>EZB erhöht die Zinsen, EU bestraft TikTok für Suchtdesign, AGG-Reform erfasst Algorithmen, und eine Studie zeigt, wer DiGA wirklich nutzt.</description>
@@ -27,114 +36,6 @@
       <pubDate>Thu, 17 Dec 2026 06:00:00 +0100</pubDate>
       <enclosure url="https://2anton1.github.io/morgen-briefing/audio/2026-12-17.mp3?v=7311718" length="7311718" type="audio/mpeg"/>
       <itunes:duration>10:09</itunes:duration>
-      <itunes:explicit>false</itunes:explicit>
-    </item>
-    <item>
-      <title>Mittwoch, 16. Dezember: G20-Erklärung, Kassenreform, Gefangenenaustausch</title>
-      <description>Die G20-Erklärung ohne Klima und Ukraine, der größte Gefangenenaustausch des Krieges, 76 Reformvorschläge der Finanzkommission Gesundheit und was synthetische Befragte taugen.</description>
-      <guid isPermaLink="false">morgen-briefing-2026-12-16-7343378</guid>
-      <pubDate>Wed, 16 Dec 2026 06:00:00 +0100</pubDate>
-      <enclosure url="https://2anton1.github.io/morgen-briefing/audio/2026-12-16.mp3?v=7343378" length="7343378" type="audio/mpeg"/>
-      <itunes:duration>10:11</itunes:duration>
-      <itunes:explicit>false</itunes:explicit>
-    </item>
-    <item>
-      <title>Dienstag, 15. Dezember: Putin beim G20, Mietwucher</title>
-      <description>Putins Videoauftritt beim G20-Gipfel, politische Einigung auf das 22. Sanktionspaket, Vorschläge gegen Mietwucher und neue Studien zu DiGA-Nutzung und Sprachmodellen in der qualitativen Forschung.</description>
-      <guid isPermaLink="false">morgen-briefing-2026-12-15-7376920</guid>
-      <pubDate>Tue, 15 Dec 2026 06:00:00 +0100</pubDate>
-      <enclosure url="https://2anton1.github.io/morgen-briefing/audio/2026-12-15.mp3?v=7376920" length="7376920" type="audio/mpeg"/>
-      <itunes:duration>10:14</itunes:duration>
-      <itunes:explicit>false</itunes:explicit>
-    </item>
-    <item>
-      <title>Montag, 14. Dezember: G20, Sanktionen, SPD-Wechsel</title>
-      <description>G20-Gipfel in Miami mit Merz-Xi-Treffen, neues EU-Sanktionspaket, Klingbeils Rückzug von der SPD-Spitze und erfundene Quellen bei KI-Werkzeugen.</description>
-      <guid isPermaLink="false">morgen-briefing-2026-12-14-6051885</guid>
-      <pubDate>Mon, 14 Dec 2026 06:00:00 +0100</pubDate>
-      <enclosure url="https://2anton1.github.io/morgen-briefing/audio/2026-12-14.mp3?v=6051885" length="6051885" type="audio/mpeg"/>
-      <itunes:duration>8:24</itunes:duration>
-      <itunes:explicit>false</itunes:explicit>
-    </item>
-    <item>
-      <title>Sonntag, 13. Dezember: Explosion in Serbien, Belgien, G20</title>
-      <description>Explosion in einer serbischen Sprengstofffabrik, Rücktritt der belgischen Regierung, Druck auf Kiew vor dem G20-Gipfel und zwei Studien zu DiGA und KI-Bias.</description>
-      <guid isPermaLink="false">morgen-briefing-2026-12-13-4669485</guid>
-      <pubDate>Sun, 13 Dec 2026 06:00:00 +0100</pubDate>
-      <enclosure url="https://2anton1.github.io/morgen-briefing/audio/2026-12-13.mp3?v=4669485" length="4669485" type="audio/mpeg"/>
-      <itunes:duration>6:29</itunes:duration>
-      <itunes:explicit>false</itunes:explicit>
-    </item>
-    <item>
-      <title>Samstag, 12. Dezember: Feuerpausen, Arzneimittelgesetz, Pflegereform</title>
-      <description>Feuerpausen über Neujahr und orthodoxe Weihnachten, das EU-Gesetz gegen Arzneimittelengpässe, Pflegereform und Wohngeld-Nullrunde, dazu ein Text über die Zukunft der DiGA.</description>
-      <guid isPermaLink="false">morgen-briefing-2026-12-12-4539708</guid>
-      <pubDate>Sat, 12 Dec 2026 06:00:00 +0100</pubDate>
-      <enclosure url="https://2anton1.github.io/morgen-briefing/audio/2026-12-12.mp3?v=4539708" length="4539708" type="audio/mpeg"/>
-      <itunes:duration>6:18</itunes:duration>
-      <itunes:explicit>false</itunes:explicit>
-    </item>
-    <item>
-      <title>Freitag, 11. Dezember: Eisenkot vereidigt, Pflegereform, Siegmund isoliert</title>
-      <description>Israel hat mit Eisenkot einen neuen Regierungschef, der Bundestag stimmt über die Pflegereform ab, Siegmund stellt sich bei der Ländertagung gegen Ukraine-Hilfe, dazu ein Sprachmodell, das Patientenwünsche in Akten findet.</description>
-      <guid isPermaLink="false">morgen-briefing-2026-12-11-7320495</guid>
-      <pubDate>Fri, 11 Dec 2026 06:00:00 +0100</pubDate>
-      <enclosure url="https://2anton1.github.io/morgen-briefing/audio/2026-12-11.mp3?v=7320495" length="7320495" type="audio/mpeg"/>
-      <itunes:duration>10:10</itunes:duration>
-      <itunes:explicit>false</itunes:explicit>
-    </item>
-    <item>
-      <title>Donnerstag, 10. Dezember: Organspende, Eisenkot-Abstimmung, Siegmund bei MPK</title>
-      <description>Der Bundestag beschließt die Widerspruchslösung bei der Organspende, Israel stimmt über Eisenkots Regierung ab, Siegmund erstmals in der Ministerpräsidentenrunde, dazu Studien zu Englands Opt-out und DiGA-Interoperabilität.</description>
-      <guid isPermaLink="false">morgen-briefing-2026-12-10-6506415</guid>
-      <pubDate>Thu, 10 Dec 2026 06:00:00 +0100</pubDate>
-      <enclosure url="https://2anton1.github.io/morgen-briefing/audio/2026-12-10.mp3?v=6506415" length="6506415" type="audio/mpeg"/>
-      <itunes:duration>9:02</itunes:duration>
-      <itunes:explicit>false</itunes:explicit>
-    </item>
-    <item>
-      <title>Mittwoch, 9. Dezember: AfD-Regierung, Ärzteprozess, DiGA-Rezepte</title>
-      <description>Siegmund ist Ministerpräsident in Sachsen-Anhalt, 80 Jahre Nürnberger Ärzteprozess, wenig eingelöste DiGA-Rezepte und eine Studie zu Vorausplanung auf der Intensivstation.</description>
-      <guid isPermaLink="false">morgen-briefing-2026-12-09-5817723</guid>
-      <pubDate>Wed, 09 Dec 2026 06:00:00 +0100</pubDate>
-      <enclosure url="https://2anton1.github.io/morgen-briefing/audio/2026-12-09.mp3?v=5817723" length="5817723" type="audio/mpeg"/>
-      <itunes:duration>8:04</itunes:duration>
-      <itunes:explicit>false</itunes:explicit>
-    </item>
-    <item>
-      <title>Dienstag, 8. Dezember: Magdeburg-Wahl, Kriegsrecht, Facharzt-Wartezeiten</title>
-      <description>Neue Lage vor der Ministerpräsidentenwahl in Magdeburg, 133 Staaten bekennen sich zum humanitären Völkerrecht, längere Wartezeiten beim Facharzt und eine Studie zur Vorausplanung bei Herzschwäche.</description>
-      <guid isPermaLink="false">morgen-briefing-2026-12-08-6489801</guid>
-      <pubDate>Tue, 08 Dec 2026 06:00:00 +0100</pubDate>
-      <enclosure url="https://2anton1.github.io/morgen-briefing/audio/2026-12-08.mp3?v=6489801" length="6489801" type="audio/mpeg"/>
-      <itunes:duration>9:00</itunes:duration>
-      <itunes:explicit>false</itunes:explicit>
-    </item>
-    <item>
-      <title>Montag, 7. Dezember: Magdeburg-Wahl, Eisenkot, Rüstungsrekord</title>
-      <description>Vor der Ministerpräsidentenwahl in Sachsen-Anhalt, Eisenkots Regierung, Eigenbeschuss bei Hormus, SIPRI-Rekord und zwei Studien zu KI als Methode.</description>
-      <guid isPermaLink="false">morgen-briefing-2026-12-07-6276015</guid>
-      <pubDate>Mon, 07 Dec 2026 06:00:00 +0100</pubDate>
-      <enclosure url="https://2anton1.github.io/morgen-briefing/audio/2026-12-07.mp3?v=6276015" length="6276015" type="audio/mpeg"/>
-      <itunes:duration>8:42</itunes:duration>
-      <itunes:explicit>false</itunes:explicit>
-    </item>
-    <item>
-      <title>Sonntag, 6. Dezember: Kaniw, Doha-Forum, KI-Kompetenz</title>
-      <description>Angriff auf das Kraftwerk Kaniw, Iran und die MI6-Chefin beim Doha-Forum, Grünen-Parteitag und ein Rahmen für KI-Kompetenz im Gesundheitswesen.</description>
-      <guid isPermaLink="false">morgen-briefing-2026-12-06-5062262</guid>
-      <pubDate>Sun, 06 Dec 2026 06:00:00 +0100</pubDate>
-      <enclosure url="https://2anton1.github.io/morgen-briefing/audio/2026-12-06.mp3?v=5062262" length="5062262" type="audio/mpeg"/>
-      <itunes:duration>7:01</itunes:duration>
-      <itunes:explicit>false</itunes:explicit>
-    </item>
-    <item>
-      <title>Samstag, 5. Dezember: Israel, OECD-Warnung, Praxis-Digitalisierung</title>
-      <description>Eisenkot vertagt die Regierungsbildung, die OECD warnt vor einer KI-Korrektur, Unfall in Sarow und Streit um Geld für digitale Praxen.</description>
-      <guid isPermaLink="false">morgen-briefing-2026-12-05-5226206</guid>
-      <pubDate>Sat, 05 Dec 2026 06:00:00 +0100</pubDate>
-      <enclosure url="https://2anton1.github.io/morgen-briefing/audio/2026-12-05.mp3?v=5226206" length="5226206" type="audio/mpeg"/>
-      <itunes:duration>7:15</itunes:duration>
       <itunes:explicit>false</itunes:explicit>
     </item>
   </channel>

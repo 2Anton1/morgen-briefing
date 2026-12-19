@@ -1,101 +1,5 @@
 [
  {
-  "date": "2026-12-05",
-  "title": "Samstag, 5. Dezember: Israel, OECD-Warnung, Praxis-Digitalisierung",
-  "summary": "Eisenkot vertagt die Regierungsbildung, die OECD warnt vor einer KI-Korrektur, Unfall in Sarow und Streit um Geld für digitale Praxen.",
-  "file": "2026-12-05.mp3",
-  "bytes": 5226206,
-  "duration": 435.487347
- },
- {
-  "date": "2026-12-06",
-  "title": "Sonntag, 6. Dezember: Kaniw, Doha-Forum, KI-Kompetenz",
-  "summary": "Angriff auf das Kraftwerk Kaniw, Iran und die MI6-Chefin beim Doha-Forum, Grünen-Parteitag und ein Rahmen für KI-Kompetenz im Gesundheitswesen.",
-  "file": "2026-12-06.mp3",
-  "bytes": 5062262,
-  "duration": 421.825306
- },
- {
-  "date": "2026-12-07",
-  "title": "Montag, 7. Dezember: Magdeburg-Wahl, Eisenkot, Rüstungsrekord",
-  "summary": "Vor der Ministerpräsidentenwahl in Sachsen-Anhalt, Eisenkots Regierung, Eigenbeschuss bei Hormus, SIPRI-Rekord und zwei Studien zu KI als Methode.",
-  "file": "2026-12-07.mp3",
-  "bytes": 6276015,
-  "duration": 522.971429
- },
- {
-  "date": "2026-12-08",
-  "title": "Dienstag, 8. Dezember: Magdeburg-Wahl, Kriegsrecht, Facharzt-Wartezeiten",
-  "summary": "Neue Lage vor der Ministerpräsidentenwahl in Magdeburg, 133 Staaten bekennen sich zum humanitären Völkerrecht, längere Wartezeiten beim Facharzt und eine Studie zur Vorausplanung bei Herzschwäche.",
-  "file": "2026-12-08.mp3",
-  "bytes": 6489801,
-  "duration": 540.786939
- },
- {
-  "date": "2026-12-09",
-  "title": "Mittwoch, 9. Dezember: AfD-Regierung, Ärzteprozess, DiGA-Rezepte",
-  "summary": "Siegmund ist Ministerpräsident in Sachsen-Anhalt, 80 Jahre Nürnberger Ärzteprozess, wenig eingelöste DiGA-Rezepte und eine Studie zu Vorausplanung auf der Intensivstation.",
-  "file": "2026-12-09.mp3",
-  "bytes": 5817723,
-  "duration": 484.780408
- },
- {
-  "date": "2026-12-10",
-  "title": "Donnerstag, 10. Dezember: Organspende, Eisenkot-Abstimmung, Siegmund bei MPK",
-  "summary": "Der Bundestag beschließt die Widerspruchslösung bei der Organspende, Israel stimmt über Eisenkots Regierung ab, Siegmund erstmals in der Ministerpräsidentenrunde, dazu Studien zu Englands Opt-out und DiGA-Interoperabilität.",
-  "file": "2026-12-10.mp3",
-  "bytes": 6506415,
-  "duration": 542.171429
- },
- {
-  "date": "2026-12-11",
-  "title": "Freitag, 11. Dezember: Eisenkot vereidigt, Pflegereform, Siegmund isoliert",
-  "summary": "Israel hat mit Eisenkot einen neuen Regierungschef, der Bundestag stimmt über die Pflegereform ab, Siegmund stellt sich bei der Ländertagung gegen Ukraine-Hilfe, dazu ein Sprachmodell, das Patientenwünsche in Akten findet.",
-  "file": "2026-12-11.mp3",
-  "bytes": 7320495,
-  "duration": 610.011429
- },
- {
-  "date": "2026-12-12",
-  "title": "Samstag, 12. Dezember: Feuerpausen, Arzneimittelgesetz, Pflegereform",
-  "summary": "Feuerpausen über Neujahr und orthodoxe Weihnachten, das EU-Gesetz gegen Arzneimittelengpässe, Pflegereform und Wohngeld-Nullrunde, dazu ein Text über die Zukunft der DiGA.",
-  "file": "2026-12-12.mp3",
-  "bytes": 4539708,
-  "duration": 378.279184
- },
- {
-  "date": "2026-12-13",
-  "title": "Sonntag, 13. Dezember: Explosion in Serbien, Belgien, G20",
-  "summary": "Explosion in einer serbischen Sprengstofffabrik, Rücktritt der belgischen Regierung, Druck auf Kiew vor dem G20-Gipfel und zwei Studien zu DiGA und KI-Bias.",
-  "file": "2026-12-13.mp3",
-  "bytes": 4669485,
-  "duration": 389.093878
- },
- {
-  "date": "2026-12-14",
-  "title": "Montag, 14. Dezember: G20, Sanktionen, SPD-Wechsel",
-  "summary": "G20-Gipfel in Miami mit Merz-Xi-Treffen, neues EU-Sanktionspaket, Klingbeils Rückzug von der SPD-Spitze und erfundene Quellen bei KI-Werkzeugen.",
-  "file": "2026-12-14.mp3",
-  "bytes": 6051885,
-  "duration": 504.293878
- },
- {
-  "date": "2026-12-15",
-  "title": "Dienstag, 15. Dezember: Putin beim G20, Mietwucher",
-  "summary": "Putins Videoauftritt beim G20-Gipfel, politische Einigung auf das 22. Sanktionspaket, Vorschläge gegen Mietwucher und neue Studien zu DiGA-Nutzung und Sprachmodellen in der qualitativen Forschung.",
-  "file": "2026-12-15.mp3",
-  "bytes": 7376920,
-  "duration": 614.713469
- },
- {
-  "date": "2026-12-16",
-  "title": "Mittwoch, 16. Dezember: G20-Erklärung, Kassenreform, Gefangenenaustausch",
-  "summary": "Die G20-Erklärung ohne Klima und Ukraine, der größte Gefangenenaustausch des Krieges, 76 Reformvorschläge der Finanzkommission Gesundheit und was synthetische Befragte taugen.",
-  "file": "2026-12-16.mp3",
-  "bytes": 7343378,
-  "duration": 611.918367
- },
- {
   "date": "2026-12-17",
   "title": "Donnerstag, 17. Dezember: EU-Gipfel, Indien-Abkommen, Rundfunkverträge",
   "summary": "Selenskyj beim EU-Gipfel und Ungarns Einlenken, Handelsabkommen mit Indien, Landtagsbeschluss zu den Rundfunkverträgen, Medizinregistergesetz und eine kritische Bilanz zu KI-Medikamentenempfehlungen.",
@@ -110,5 +14,13 @@
   "file": "2026-12-18.mp3",
   "bytes": 6400463,
   "duration": 533.342041
+ },
+ {
+  "date": "2026-12-19",
+  "title": "Samstag, 19. Dezember: Breitscheidplatz, Bundesrat, Medizinregister",
+  "summary": "Zehn Jahre nach dem Anschlag am Breitscheidplatz, Pflegereform und AfD-Prüfung im Bundesrat, das neue Medizinregistergesetz und warum KI-Konsens trügen kann.",
+  "file": "2026-12-19.mp3",
+  "bytes": 4440965,
+  "duration": 370.050612
  }
 ]
