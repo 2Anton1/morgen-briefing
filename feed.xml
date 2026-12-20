@@ -10,7 +10,16 @@
     <itunes:block>Yes</itunes:block>
     <itunes:explicit>false</itunes:explicit>
     <itunes:category text="News"/>
-    <lastBuildDate>Sat, 19 Dec 2026 05:16:26 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 20 Dec 2026 05:15:34 +0000</lastBuildDate>
+    <item>
+      <title>Sonntag, 20. Dezember: Israel, Charité-Tarif, Kassenreform</title>
+      <description>Unruhige Wochenenden in Israel, Tarifeinigung an der Charité, Linnemanns Pläne für die Krankenkassen und eine Studie zu fairer KI bei seltenen Erkrankungen.</description>
+      <guid isPermaLink="false">morgen-briefing-2026-12-20-4636570</guid>
+      <pubDate>Sun, 20 Dec 2026 06:00:00 +0100</pubDate>
+      <enclosure url="https://2anton1.github.io/morgen-briefing/audio/2026-12-20.mp3?v=4636570" length="4636570" type="audio/mpeg"/>
+      <itunes:duration>6:26</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>Samstag, 19. Dezember: Breitscheidplatz, Bundesrat, Medizinregister</title>
       <description>Zehn Jahre nach dem Anschlag am Breitscheidplatz, Pflegereform und AfD-Prüfung im Bundesrat, das neue Medizinregistergesetz und warum KI-Konsens trügen kann.</description>
@@ -27,15 +36,6 @@
       <pubDate>Fri, 18 Dec 2026 06:00:00 +0100</pubDate>
       <enclosure url="https://2anton1.github.io/morgen-briefing/audio/2026-12-18.mp3?v=6400463" length="6400463" type="audio/mpeg"/>
       <itunes:duration>8:53</itunes:duration>
-      <itunes:explicit>false</itunes:explicit>
-    </item>
-    <item>
-      <title>Donnerstag, 17. Dezember: EU-Gipfel, Indien-Abkommen, Rundfunkverträge</title>
-      <description>Selenskyj beim EU-Gipfel und Ungarns Einlenken, Handelsabkommen mit Indien, Landtagsbeschluss zu den Rundfunkverträgen, Medizinregistergesetz und eine kritische Bilanz zu KI-Medikamentenempfehlungen.</description>
-      <guid isPermaLink="false">morgen-briefing-2026-12-17-7311718</guid>
-      <pubDate>Thu, 17 Dec 2026 06:00:00 +0100</pubDate>
-      <enclosure url="https://2anton1.github.io/morgen-briefing/audio/2026-12-17.mp3?v=7311718" length="7311718" type="audio/mpeg"/>
-      <itunes:duration>10:09</itunes:duration>
       <itunes:explicit>false</itunes:explicit>
     </item>
   </channel>

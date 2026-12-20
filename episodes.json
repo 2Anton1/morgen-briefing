@@ -1,26 +1,26 @@
 [
- {
-  "date": "2026-12-17",
-  "title": "Donnerstag, 17. Dezember: EU-Gipfel, Indien-Abkommen, Rundfunkverträge",
-  "summary": "Selenskyj beim EU-Gipfel und Ungarns Einlenken, Handelsabkommen mit Indien, Landtagsbeschluss zu den Rundfunkverträgen, Medizinregistergesetz und eine kritische Bilanz zu KI-Medikamentenempfehlungen.",
-  "file": "2026-12-17.mp3",
-  "bytes": 7311718,
-  "duration": 609.28
- },
- {
-  "date": "2026-12-18",
-  "title": "Freitag, 18. Dezember: EZB-Zinsen, TikTok-Strafe, Diskriminierungsschutz",
-  "summary": "EZB erhöht die Zinsen, EU bestraft TikTok für Suchtdesign, AGG-Reform erfasst Algorithmen, und eine Studie zeigt, wer DiGA wirklich nutzt.",
-  "file": "2026-12-18.mp3",
-  "bytes": 6400463,
-  "duration": 533.342041
- },
- {
-  "date": "2026-12-19",
-  "title": "Samstag, 19. Dezember: Breitscheidplatz, Bundesrat, Medizinregister",
-  "summary": "Zehn Jahre nach dem Anschlag am Breitscheidplatz, Pflegereform und AfD-Prüfung im Bundesrat, das neue Medizinregistergesetz und warum KI-Konsens trügen kann.",
-  "file": "2026-12-19.mp3",
-  "bytes": 4440965,
-  "duration": 370.050612
- }
+  {
+    "date": "2026-12-18",
+    "title": "Freitag, 18. Dezember: EZB-Zinsen, TikTok-Strafe, Diskriminierungsschutz",
+    "summary": "EZB erhöht die Zinsen, EU bestraft TikTok für Suchtdesign, AGG-Reform erfasst Algorithmen, und eine Studie zeigt, wer DiGA wirklich nutzt.",
+    "file": "2026-12-18.mp3",
+    "bytes": 6400463,
+    "duration": 533.342041
+  },
+  {
+    "date": "2026-12-19",
+    "title": "Samstag, 19. Dezember: Breitscheidplatz, Bundesrat, Medizinregister",
+    "summary": "Zehn Jahre nach dem Anschlag am Breitscheidplatz, Pflegereform und AfD-Prüfung im Bundesrat, das neue Medizinregistergesetz und warum KI-Konsens trügen kann.",
+    "file": "2026-12-19.mp3",
+    "bytes": 4440965,
+    "duration": 370.050612
+  },
+  {
+    "date": "2026-12-20",
+    "title": "Sonntag, 20. Dezember: Israel, Charité-Tarif, Kassenreform",
+    "summary": "Unruhige Wochenenden in Israel, Tarifeinigung an der Charité, Linnemanns Pläne für die Krankenkassen und eine Studie zu fairer KI bei seltenen Erkrankungen.",
+    "file": "2026-12-20.mp3",
+    "bytes": 4636570,
+    "duration": 386.35102
+  }
 ]
