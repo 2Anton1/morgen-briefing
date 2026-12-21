@@ -1,13 +1,5 @@
 [
   {
-    "date": "2026-12-18",
-    "title": "Freitag, 18. Dezember: EZB-Zinsen, TikTok-Strafe, Diskriminierungsschutz",
-    "summary": "EZB erhöht die Zinsen, EU bestraft TikTok für Suchtdesign, AGG-Reform erfasst Algorithmen, und eine Studie zeigt, wer DiGA wirklich nutzt.",
-    "file": "2026-12-18.mp3",
-    "bytes": 6400463,
-    "duration": 533.342041
-  },
-  {
     "date": "2026-12-19",
     "title": "Samstag, 19. Dezember: Breitscheidplatz, Bundesrat, Medizinregister",
     "summary": "Zehn Jahre nach dem Anschlag am Breitscheidplatz, Pflegereform und AfD-Prüfung im Bundesrat, das neue Medizinregistergesetz und warum KI-Konsens trügen kann.",
@@ -22,5 +14,13 @@
     "file": "2026-12-20.mp3",
     "bytes": 4636570,
     "duration": 386.35102
+  },
+  {
+    "date": "2026-12-21",
+    "title": "Montag, 21. Dezember: Krim-Brücke, Frankreich, Hisbollah",
+    "summary": "Neue Angriffe auf die Krim-Brücke vor der Weihnachtswaffenruhe, Proteste in Frankreich und Beirut, ein Russland-Verdacht in Serbien und was die DiGA-Erstattung mit Geschäftsmodellen macht.",
+    "file": "2026-12-21.mp3",
+    "bytes": 5883551,
+    "duration": 490.266122
   }
 ]
