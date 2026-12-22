@@ -10,7 +10,16 @@
     <itunes:block>Yes</itunes:block>
     <itunes:explicit>false</itunes:explicit>
     <itunes:category text="News"/>
-    <lastBuildDate>Mon, 21 Dec 2026 05:16:44 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 22 Dec 2026 05:16:43 +0000</lastBuildDate>
+    <item>
+      <title>Dienstag, 22. Dezember: Eisenkot bei Trump, UN ohne Chef</title>
+      <description>Eisenkot trifft Trump, die UN bekommen eine Übergangschefin, Merz lehnt die AfD-Arbeitsgruppe ab, und synthetische Klinikdaten werden selten auf Sicherheit geprüft.</description>
+      <guid isPermaLink="false">morgen-briefing-2026-12-22-6502340</guid>
+      <pubDate>Tue, 22 Dec 2026 06:00:00 +0100</pubDate>
+      <enclosure url="https://2anton1.github.io/morgen-briefing/audio/2026-12-22.mp3?v=6502340" length="6502340" type="audio/mpeg"/>
+      <itunes:duration>9:01</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>Montag, 21. Dezember: Krim-Brücke, Frankreich, Hisbollah</title>
       <description>Neue Angriffe auf die Krim-Brücke vor der Weihnachtswaffenruhe, Proteste in Frankreich und Beirut, ein Russland-Verdacht in Serbien und was die DiGA-Erstattung mit Geschäftsmodellen macht.</description>
@@ -27,15 +36,6 @@
       <pubDate>Sun, 20 Dec 2026 06:00:00 +0100</pubDate>
       <enclosure url="https://2anton1.github.io/morgen-briefing/audio/2026-12-20.mp3?v=4636570" length="4636570" type="audio/mpeg"/>
       <itunes:duration>6:26</itunes:duration>
-      <itunes:explicit>false</itunes:explicit>
-    </item>
-    <item>
-      <title>Samstag, 19. Dezember: Breitscheidplatz, Bundesrat, Medizinregister</title>
-      <description>Zehn Jahre nach dem Anschlag am Breitscheidplatz, Pflegereform und AfD-Prüfung im Bundesrat, das neue Medizinregistergesetz und warum KI-Konsens trügen kann.</description>
-      <guid isPermaLink="false">morgen-briefing-2026-12-19-4440965</guid>
-      <pubDate>Sat, 19 Dec 2026 06:00:00 +0100</pubDate>
-      <enclosure url="https://2anton1.github.io/morgen-briefing/audio/2026-12-19.mp3?v=4440965" length="4440965" type="audio/mpeg"/>
-      <itunes:duration>6:10</itunes:duration>
       <itunes:explicit>false</itunes:explicit>
     </item>
   </channel>
