@@ -10,7 +10,16 @@
     <itunes:block>Yes</itunes:block>
     <itunes:explicit>false</itunes:explicit>
     <itunes:category text="News"/>
-    <lastBuildDate>Wed, 23 Dec 2026 05:16:23 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 24 Dec 2026 05:16:59 +0000</lastBuildDate>
+    <item>
+      <title>Donnerstag, 24. Dezember: Waffenruhe, Finnland-Abschuss, KI-Gespräche</title>
+      <description>Heiligabend: Die Weihnachtswaffenruhe in der Ukraine gilt, Finnland schießt ein Flugobjekt ab, und eine Pilotstudie lässt eine KI Gespräche über Behandlungswünsche führen.</description>
+      <guid isPermaLink="false">morgen-briefing-2026-12-24-5810200</guid>
+      <pubDate>Thu, 24 Dec 2026 06:00:00 +0100</pubDate>
+      <enclosure url="https://2anton1.github.io/morgen-briefing/audio/2026-12-24.mp3?v=5810200" length="5810200" type="audio/mpeg"/>
+      <itunes:duration>8:04</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>Mittwoch, 23. Dezember: Eisenkot-Ergebnis, DAAD-Angriff, KI-Kompetenz</title>
       <description>Trump ohne Iran-Plan, Angriffe vor der Ukraine-Feuerpause, Cyberangriff auf den DAAD, Maradona-Urteil und eine Studie zu KI-Kompetenz.</description>
@@ -27,15 +36,6 @@
       <pubDate>Tue, 22 Dec 2026 06:00:00 +0100</pubDate>
       <enclosure url="https://2anton1.github.io/morgen-briefing/audio/2026-12-22.mp3?v=6502340" length="6502340" type="audio/mpeg"/>
       <itunes:duration>9:01</itunes:duration>
-      <itunes:explicit>false</itunes:explicit>
-    </item>
-    <item>
-      <title>Montag, 21. Dezember: Krim-Brücke, Frankreich, Hisbollah</title>
-      <description>Neue Angriffe auf die Krim-Brücke vor der Weihnachtswaffenruhe, Proteste in Frankreich und Beirut, ein Russland-Verdacht in Serbien und was die DiGA-Erstattung mit Geschäftsmodellen macht.</description>
-      <guid isPermaLink="false">morgen-briefing-2026-12-21-5883551</guid>
-      <pubDate>Mon, 21 Dec 2026 06:00:00 +0100</pubDate>
-      <enclosure url="https://2anton1.github.io/morgen-briefing/audio/2026-12-21.mp3?v=5883551" length="5883551" type="audio/mpeg"/>
-      <itunes:duration>8:10</itunes:duration>
       <itunes:explicit>false</itunes:explicit>
     </item>
   </channel>

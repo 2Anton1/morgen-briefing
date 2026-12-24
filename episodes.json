@@ -1,13 +1,5 @@
 [
   {
-    "date": "2026-12-21",
-    "title": "Montag, 21. Dezember: Krim-Brücke, Frankreich, Hisbollah",
-    "summary": "Neue Angriffe auf die Krim-Brücke vor der Weihnachtswaffenruhe, Proteste in Frankreich und Beirut, ein Russland-Verdacht in Serbien und was die DiGA-Erstattung mit Geschäftsmodellen macht.",
-    "file": "2026-12-21.mp3",
-    "bytes": 5883551,
-    "duration": 490.266122
-  },
-  {
     "date": "2026-12-22",
     "title": "Dienstag, 22. Dezember: Eisenkot bei Trump, UN ohne Chef",
     "summary": "Eisenkot trifft Trump, die UN bekommen eine Übergangschefin, Merz lehnt die AfD-Arbeitsgruppe ab, und synthetische Klinikdaten werden selten auf Sicherheit geprüft.",
@@ -22,5 +14,13 @@
     "file": "2026-12-23.mp3",
     "bytes": 6918627,
     "duration": 576.522449
+  },
+  {
+    "date": "2026-12-24",
+    "title": "Donnerstag, 24. Dezember: Waffenruhe, Finnland-Abschuss, KI-Gespräche",
+    "summary": "Heiligabend: Die Weihnachtswaffenruhe in der Ukraine gilt, Finnland schießt ein Flugobjekt ab, und eine Pilotstudie lässt eine KI Gespräche über Behandlungswünsche führen.",
+    "file": "2026-12-24.mp3",
+    "bytes": 5810200,
+    "duration": 484.153469
   }
 ]
