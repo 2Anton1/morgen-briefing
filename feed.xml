@@ -10,7 +10,16 @@
     <itunes:block>Yes</itunes:block>
     <itunes:explicit>false</itunes:explicit>
     <itunes:category text="News"/>
-    <lastBuildDate>Thu, 24 Dec 2026 05:16:59 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 26 Dec 2026 05:16:45 +0000</lastBuildDate>
+    <item>
+      <title>Samstag, 26. Dezember: Waffenruhe vorbei, Chipstreit</title>
+      <description>Raketen auf Kiew nach Ende der Weihnachtspause, Marschflugkörper über Finnland, KI-Chipgesetz und Chinas Drohung, eine Studie zu KI bei der Bewerberauswahl.</description>
+      <guid isPermaLink="false">morgen-briefing-2026-12-26-5155362</guid>
+      <pubDate>Sat, 26 Dec 2026 06:00:00 +0100</pubDate>
+      <enclosure url="https://2anton1.github.io/morgen-briefing/audio/2026-12-26.mp3?v=5155362" length="5155362" type="audio/mpeg"/>
+      <itunes:duration>7:09</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>Donnerstag, 24. Dezember: Waffenruhe, Finnland-Abschuss, KI-Gespräche</title>
       <description>Heiligabend: Die Weihnachtswaffenruhe in der Ukraine gilt, Finnland schießt ein Flugobjekt ab, und eine Pilotstudie lässt eine KI Gespräche über Behandlungswünsche führen.</description>
@@ -18,24 +27,6 @@
       <pubDate>Thu, 24 Dec 2026 06:00:00 +0100</pubDate>
       <enclosure url="https://2anton1.github.io/morgen-briefing/audio/2026-12-24.mp3?v=5810200" length="5810200" type="audio/mpeg"/>
       <itunes:duration>8:04</itunes:duration>
-      <itunes:explicit>false</itunes:explicit>
-    </item>
-    <item>
-      <title>Mittwoch, 23. Dezember: Eisenkot-Ergebnis, DAAD-Angriff, KI-Kompetenz</title>
-      <description>Trump ohne Iran-Plan, Angriffe vor der Ukraine-Feuerpause, Cyberangriff auf den DAAD, Maradona-Urteil und eine Studie zu KI-Kompetenz.</description>
-      <guid isPermaLink="false">morgen-briefing-2026-12-23-6918627</guid>
-      <pubDate>Wed, 23 Dec 2026 06:00:00 +0100</pubDate>
-      <enclosure url="https://2anton1.github.io/morgen-briefing/audio/2026-12-23.mp3?v=6918627" length="6918627" type="audio/mpeg"/>
-      <itunes:duration>9:36</itunes:duration>
-      <itunes:explicit>false</itunes:explicit>
-    </item>
-    <item>
-      <title>Dienstag, 22. Dezember: Eisenkot bei Trump, UN ohne Chef</title>
-      <description>Eisenkot trifft Trump, die UN bekommen eine Übergangschefin, Merz lehnt die AfD-Arbeitsgruppe ab, und synthetische Klinikdaten werden selten auf Sicherheit geprüft.</description>
-      <guid isPermaLink="false">morgen-briefing-2026-12-22-6502340</guid>
-      <pubDate>Tue, 22 Dec 2026 06:00:00 +0100</pubDate>
-      <enclosure url="https://2anton1.github.io/morgen-briefing/audio/2026-12-22.mp3?v=6502340" length="6502340" type="audio/mpeg"/>
-      <itunes:duration>9:01</itunes:duration>
       <itunes:explicit>false</itunes:explicit>
     </item>
   </channel>
