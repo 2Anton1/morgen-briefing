@@ -10,7 +10,16 @@
     <itunes:block>Yes</itunes:block>
     <itunes:explicit>false</itunes:explicit>
     <itunes:category text="News"/>
-    <lastBuildDate>Sun, 27 Dec 2026 05:16:20 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 28 Dec 2026 05:16:57 +0000</lastBuildDate>
+    <item>
+      <title>Montag, 28. Dezember: Serbien-Wahl, Libanon, Facharztgarantie</title>
+      <description>Klarer Wahlsieg in Serbien, Lage im Libanon nach dem Angriff bei Beirut, US-Gesprächsangebot an Iran, Streit um die Facharztgarantie und zwei Arbeiten zu KI in Intensivmedizin und Leitlinien.</description>
+      <guid isPermaLink="false">morgen-briefing-2026-12-28-6516446</guid>
+      <pubDate>Mon, 28 Dec 2026 06:00:00 +0100</pubDate>
+      <enclosure url="https://2anton1.github.io/morgen-briefing/audio/2026-12-28.mp3?v=6516446" length="6516446" type="audio/mpeg"/>
+      <itunes:duration>9:03</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>Sonntag, 27. Dezember: Beirut, Serbien-Wahl, Ebola</title>
       <description>Israelischer Angriff bei Beirut, Präsidentenwahl in Serbien, über siebentausend Ebola-Tote im Kongo und die Frage, ob alte Forschungsdaten mit KI neu ausgewertet werden dürfen.</description>
