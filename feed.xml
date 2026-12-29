@@ -10,7 +10,16 @@
     <itunes:block>Yes</itunes:block>
     <itunes:explicit>false</itunes:explicit>
     <itunes:category text="News"/>
-    <lastBuildDate>Mon, 28 Dec 2026 05:16:57 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 29 Dec 2026 05:17:27 +0000</lastBuildDate>
+    <item>
+      <title>Dienstag, 29. Dezember: US-Angriff auf Kuba, Putin, Klinikreform</title>
+      <description>Die USA greifen Ziele in Havanna an, Putin erklärt Finnland den Raketenvorfall, Iran sagt Gespräche ab und die Kassen zweifeln an der Klinikreform.</description>
+      <guid isPermaLink="false">morgen-briefing-2026-12-29-6515506</guid>
+      <pubDate>Tue, 29 Dec 2026 06:00:00 +0100</pubDate>
+      <enclosure url="https://2anton1.github.io/morgen-briefing/audio/2026-12-29.mp3?v=6515506" length="6515506" type="audio/mpeg"/>
+      <itunes:duration>9:02</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>Montag, 28. Dezember: Serbien-Wahl, Libanon, Facharztgarantie</title>
       <description>Klarer Wahlsieg in Serbien, Lage im Libanon nach dem Angriff bei Beirut, US-Gesprächsangebot an Iran, Streit um die Facharztgarantie und zwei Arbeiten zu KI in Intensivmedizin und Leitlinien.</description>
@@ -27,15 +36,6 @@
       <pubDate>Sun, 27 Dec 2026 06:00:00 +0100</pubDate>
       <enclosure url="https://2anton1.github.io/morgen-briefing/audio/2026-12-27.mp3?v=4893302" length="4893302" type="audio/mpeg"/>
       <itunes:duration>6:47</itunes:duration>
-      <itunes:explicit>false</itunes:explicit>
-    </item>
-    <item>
-      <title>Samstag, 26. Dezember: Waffenruhe vorbei, Chipstreit</title>
-      <description>Raketen auf Kiew nach Ende der Weihnachtspause, Marschflugkörper über Finnland, KI-Chipgesetz und Chinas Drohung, eine Studie zu KI bei der Bewerberauswahl.</description>
-      <guid isPermaLink="false">morgen-briefing-2026-12-26-5155362</guid>
-      <pubDate>Sat, 26 Dec 2026 06:00:00 +0100</pubDate>
-      <enclosure url="https://2anton1.github.io/morgen-briefing/audio/2026-12-26.mp3?v=5155362" length="5155362" type="audio/mpeg"/>
-      <itunes:duration>7:09</itunes:duration>
       <itunes:explicit>false</itunes:explicit>
     </item>
   </channel>
