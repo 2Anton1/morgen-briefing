@@ -1,13 +1,5 @@
 [
   {
-    "date": "2026-12-27",
-    "title": "Sonntag, 27. Dezember: Beirut, Serbien-Wahl, Ebola",
-    "summary": "Israelischer Angriff bei Beirut, Präsidentenwahl in Serbien, über siebentausend Ebola-Tote im Kongo und die Frage, ob alte Forschungsdaten mit KI neu ausgewertet werden dürfen.",
-    "file": "2026-12-27.mp3",
-    "bytes": 4893302,
-    "duration": 407.745306
-  },
-  {
     "date": "2026-12-28",
     "title": "Montag, 28. Dezember: Serbien-Wahl, Libanon, Facharztgarantie",
     "summary": "Klarer Wahlsieg in Serbien, Lage im Libanon nach dem Angriff bei Beirut, US-Gesprächsangebot an Iran, Streit um die Facharztgarantie und zwei Arbeiten zu KI in Intensivmedizin und Leitlinien.",
@@ -22,5 +14,13 @@
     "file": "2026-12-29.mp3",
     "bytes": 6515506,
     "duration": 542.92898
+  },
+  {
+    "date": "2026-12-30",
+    "title": "Mittwoch, 30. Dezember: Kuba-Gespräche, Gefangenenaustausch, Notaufnahmen",
+    "summary": "Sicherheitsrat ohne Ergebnis, Rubio verhandelt mit Kuba, 1.400 Gefangene vor der Neujahrsfeuerpause, Karlsruhe zu Flughafenverfahren, volle Notaufnahmen und warum man erst selbst urteilen sollte, bevor man die KI fragt.",
+    "file": "2026-12-30.mp3",
+    "bytes": 6840260,
+    "duration": 569.991837
   }
 ]
