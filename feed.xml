@@ -10,7 +10,16 @@
     <itunes:block>Yes</itunes:block>
     <itunes:explicit>false</itunes:explicit>
     <itunes:category text="News"/>
-    <lastBuildDate>Wed, 30 Dec 2026 05:16:40 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 31 Dec 2026 05:17:39 +0000</lastBuildDate>
+    <item>
+      <title>Donnerstag, 31. Dezember: Angriff vor Feuerpause, Sabotageplan, Karlsruhe</title>
+      <description>Schwerer Angriff auf die Ukraine vor der Neujahrsfeuerpause, Bundesanwaltschaft sieht Russland hinter Sabotageplan in Südbaden, Karlsruhe stärkt Rechtsschutz im Flughafenverfahren, Streit um Facharztsteuerung und eine Bias-Studie ohne Befund.</description>
+      <guid isPermaLink="false">morgen-briefing-2026-12-31-7436165</guid>
+      <pubDate>Thu, 31 Dec 2026 06:00:00 +0100</pubDate>
+      <enclosure url="https://2anton1.github.io/morgen-briefing/audio/2026-12-31.mp3?v=7436165" length="7436165" type="audio/mpeg"/>
+      <itunes:duration>10:19</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>Mittwoch, 30. Dezember: Kuba-Gespräche, Gefangenenaustausch, Notaufnahmen</title>
       <description>Sicherheitsrat ohne Ergebnis, Rubio verhandelt mit Kuba, 1.400 Gefangene vor der Neujahrsfeuerpause, Karlsruhe zu Flughafenverfahren, volle Notaufnahmen und warum man erst selbst urteilen sollte, bevor man die KI fragt.</description>
@@ -27,15 +36,6 @@
       <pubDate>Tue, 29 Dec 2026 06:00:00 +0100</pubDate>
       <enclosure url="https://2anton1.github.io/morgen-briefing/audio/2026-12-29.mp3?v=6515506" length="6515506" type="audio/mpeg"/>
       <itunes:duration>9:02</itunes:duration>
-      <itunes:explicit>false</itunes:explicit>
-    </item>
-    <item>
-      <title>Montag, 28. Dezember: Serbien-Wahl, Libanon, Facharztgarantie</title>
-      <description>Klarer Wahlsieg in Serbien, Lage im Libanon nach dem Angriff bei Beirut, US-Gesprächsangebot an Iran, Streit um die Facharztgarantie und zwei Arbeiten zu KI in Intensivmedizin und Leitlinien.</description>
-      <guid isPermaLink="false">morgen-briefing-2026-12-28-6516446</guid>
-      <pubDate>Mon, 28 Dec 2026 06:00:00 +0100</pubDate>
-      <enclosure url="https://2anton1.github.io/morgen-briefing/audio/2026-12-28.mp3?v=6516446" length="6516446" type="audio/mpeg"/>
-      <itunes:duration>9:03</itunes:duration>
       <itunes:explicit>false</itunes:explicit>
     </item>
   </channel>
