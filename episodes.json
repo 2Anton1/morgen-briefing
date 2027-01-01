@@ -1,13 +1,5 @@
 [
  {
-  "date": "2026-12-29",
-  "title": "Dienstag, 29. Dezember: US-Angriff auf Kuba, Putin, Klinikreform",
-  "summary": "Die USA greifen Ziele in Havanna an, Putin erklärt Finnland den Raketenvorfall, Iran sagt Gespräche ab und die Kassen zweifeln an der Klinikreform.",
-  "file": "2026-12-29.mp3",
-  "bytes": 6515506,
-  "duration": 542.92898
- },
- {
   "date": "2026-12-30",
   "title": "Mittwoch, 30. Dezember: Kuba-Gespräche, Gefangenenaustausch, Notaufnahmen",
   "summary": "Sicherheitsrat ohne Ergebnis, Rubio verhandelt mit Kuba, 1.400 Gefangene vor der Neujahrsfeuerpause, Karlsruhe zu Flughafenverfahren, volle Notaufnahmen und warum man erst selbst urteilen sollte, bevor man die KI fragt.",
@@ -22,5 +14,13 @@
   "file": "2026-12-31.mp3",
   "bytes": 7436165,
   "duration": 619.650612
+ },
+ {
+  "date": "2027-01-01",
+  "title": "Freitag, 1. Januar: Silvesternacht, Merz-Ansprache, Feuerpause",
+  "summary": "Silvesterbilanz, Neujahrsansprache des Kanzlers, brüchige Feuerpause in der Ukraine, was sich ab heute im Gesundheitswesen ändert, und eine Studie zu KI-Sprechern.",
+  "file": "2027-01-01.mp3",
+  "bytes": 6612681,
+  "duration": 551.026939
  }
 ]
