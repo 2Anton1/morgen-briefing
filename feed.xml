@@ -10,7 +10,16 @@
     <itunes:block>Yes</itunes:block>
     <itunes:explicit>false</itunes:explicit>
     <itunes:category text="News"/>
-    <lastBuildDate>Fri, 01 Jan 2027 05:16:56 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 02 Jan 2027 05:16:02 +0000</lastBuildDate>
+    <item>
+      <title>Samstag, 2. Januar: Neue Angriffe auf Iran</title>
+      <description>USA und Israel greifen den Iran an, die Ukraine-Feuerpause ist vorbei, die EU stoppt russisches Flüssiggas, und eine Übersicht zeigt, was synthetische Befragte leisten.</description>
+      <guid isPermaLink="false">morgen-briefing-2027-01-02-4546918</guid>
+      <pubDate>Sat, 02 Jan 2027 06:00:00 +0100</pubDate>
+      <enclosure url="https://2anton1.github.io/morgen-briefing/audio/2027-01-02.mp3?v=4546918" length="4546918" type="audio/mpeg"/>
+      <itunes:duration>6:18</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>Freitag, 1. Januar: Silvesternacht, Merz-Ansprache, Feuerpause</title>
       <description>Silvesterbilanz, Neujahrsansprache des Kanzlers, brüchige Feuerpause in der Ukraine, was sich ab heute im Gesundheitswesen ändert, und eine Studie zu KI-Sprechern.</description>
@@ -27,15 +36,6 @@
       <pubDate>Thu, 31 Dec 2026 06:00:00 +0100</pubDate>
       <enclosure url="https://2anton1.github.io/morgen-briefing/audio/2026-12-31.mp3?v=7436165" length="7436165" type="audio/mpeg"/>
       <itunes:duration>10:19</itunes:duration>
-      <itunes:explicit>false</itunes:explicit>
-    </item>
-    <item>
-      <title>Mittwoch, 30. Dezember: Kuba-Gespräche, Gefangenenaustausch, Notaufnahmen</title>
-      <description>Sicherheitsrat ohne Ergebnis, Rubio verhandelt mit Kuba, 1.400 Gefangene vor der Neujahrsfeuerpause, Karlsruhe zu Flughafenverfahren, volle Notaufnahmen und warum man erst selbst urteilen sollte, bevor man die KI fragt.</description>
-      <guid isPermaLink="false">morgen-briefing-2026-12-30-6840260</guid>
-      <pubDate>Wed, 30 Dec 2026 06:00:00 +0100</pubDate>
-      <enclosure url="https://2anton1.github.io/morgen-briefing/audio/2026-12-30.mp3?v=6840260" length="6840260" type="audio/mpeg"/>
-      <itunes:duration>9:29</itunes:duration>
       <itunes:explicit>false</itunes:explicit>
     </item>
   </channel>
